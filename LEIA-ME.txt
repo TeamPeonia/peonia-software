@@ -1,0 +1,10 @@
+Arquivos ajustados:
+- Remove o círculo roxo do hero.
+- Exibe a assinatura horizontal Peônia em índigo no tema claro e branca no tema escuro.
+- Aplica Arista Pro Regular e Bold em todo o site.
+
+Arquivos de fonte esperados no projeto:
+assets/fonts/AristaPro-Regular.woff2
+assets/fonts/AristaPro-Bold.woff2
+
+As fontes não estão incluídas neste pacote. Use os arquivos licenciados da marca.
