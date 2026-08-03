@@ -1,210 +1,269 @@
 <!doctype html>
-<html lang="pt-BR">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Peonia | Sites, automações e sistemas para negócios que querem evoluir</title>
-    <meta name="description" content="A Peonia cria sites, automações de WhatsApp, CRMs e sistemas sob medida para organizar atendimento, presença digital e processos.">
-    <meta name="robots" content="index, follow">
-    <link rel="canonical" href="https://peonia.com.br/">
-    <meta property="og:type" content="website">
-    <meta property="og:title" content="Peonia | Software, automação e presença digital">
-    <meta property="og:description" content="Sites, automações e sistemas para negócios que querem evoluir com mais organização.">
-    <meta property="og:url" content="https://peonia.com.br/">
-    <meta property="og:image" content="https://peonia.com.br/assets/img/backgrounds/og-peonia.jpg">
-    <meta name="twitter:image" content="https://peonia.com.br/assets/img/backgrounds/og-peonia.jpg">
-    <meta name="theme-color" content="#08111F">
-    <link rel="icon" href="assets/svg/peonia-mark.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="assets/css/tokens.css">
-    <link rel="stylesheet" href="assets/css/base.css">
-    <link rel="stylesheet" href="assets/css/layout.css">
-    <link rel="stylesheet" href="assets/css/components.css">
-    <link rel="stylesheet" href="assets/css/pages.css">
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "Organization",
-        "name": "Peonia",
-        "url": "https://peonia.com.br/",
-        "logo": "https://peonia.com.br/assets/svg/peonia-mark.svg",
-        "description": "Empresa de tecnologia, software, automação e presença digital."
-      }
-    </script>
-  </head>
-  <body class="page page-home">
-    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+<html lang="pt-BR" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Esboço de interface do website portfólio da Peônia Software Solutions." />
+  <title>Peônia — Tecnologia para criar, conectar e simplificar</title>
+  <link rel="icon" href="assets/peonia-symbol-indigo.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 
-    <header class="site-header" data-site-header>
-      <div class="container header-shell">
-        <a class="brand" href="index.html" aria-label="Peonia - página inicial">
-          <img src="assets/svg/peonia-mark.svg" width="36" height="36" alt="" aria-hidden="true">
-          <span>Peonia</span>
-        </a>
+  <header class="site-header" id="inicio">
+    <div class="container nav-shell">
+      <a class="brand" href="#inicio" aria-label="Peônia — início">
+        <img class="brand-logo brand-logo--light" src="assets/peonia-logo-graphite.png" alt="Peônia" />
+        <img class="brand-logo brand-logo--dark" src="assets/peonia-logo-white.png" alt="Peônia" />
+      </a>
 
-        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" data-nav-toggle>
-          <span class="sr-only">Abrir menu</span>
-          <span aria-hidden="true"></span>
-          <span aria-hidden="true"></span>
+      <nav class="nav-links" aria-label="Navegação principal">
+        <a href="#servicos">Serviços</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#produtos">Produtos</a>
+        <a href="#sobre">Sobre</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-button" id="themeToggle" type="button" aria-label="Alternar tema" aria-pressed="false">
+          <svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v2m0 14v2M3 12h2m14 0h2M5.64 5.64l1.42 1.42m9.88 9.88 1.42 1.42M18.36 5.64l-1.42 1.42M7.06 16.94l-1.42 1.42M16 12a4 4 0 1 1-8 0 4 4 0 0 1 8 0Z"/></svg>
+          <svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 15.2A8 8 0 0 1 8.8 4 8.5 8.5 0 1 0 20 15.2Z"/></svg>
         </button>
-
-        <nav class="primary-nav" id="primary-nav" aria-label="Navegação principal" data-primary-nav>
-          <a href="servicos.html">Serviços</a>
-          <a href="exemplos.html">Exemplos</a>
-          <a href="produtos.html">Produtos</a>
-          <a href="sobre.html">Sobre</a>
-          <a href="contato.html">Contato</a>
-        </nav>
-
-        <a class="header-cta" href="contato.html" data-contact-link>Falar com a Peonia</a>
+        <a class="button button--small button--primary" href="#contato">Falar com a Peônia</a>
+        <button class="menu-button" id="menuToggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobileNav">
+          <span></span><span></span><span></span>
+        </button>
       </div>
-    </header>
+    </div>
+    <nav class="mobile-nav" id="mobileNav" aria-label="Navegação móvel">
+      <a href="#servicos">Serviços</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#produtos">Produtos</a>
+      <a href="#sobre">Sobre</a>
+      <a class="button button--primary" href="#contato">Falar com a Peônia</a>
+    </nav>
+  </header>
 
-    <main id="conteudo">
-      <section class="hero hero-home section-dark">
-        <div class="hero-grain" aria-hidden="true"></div>
-        <div class="container hero-grid">
-          <div class="hero-copy" data-reveal>
-            <span class="hero-accent" aria-hidden="true"></span>
-            <p class="eyebrow">Software, automação e presença digital</p>
-            <h1>Sites, automações e sistemas para negócios que querem evoluir.</h1>
-            <p class="hero-lede">
-              A Peonia desenvolve experiências digitais, automações de WhatsApp, CRMs e aplicações sob medida para transformar ideias em soluções úteis.
-            </p>
-            <div class="hero-actions" aria-label="Ações principais">
-              <a class="button button-primary" href="servicos.html">Conhecer serviços</a>
-              <a class="button button-secondary" href="exemplos.html">Ver exemplos</a>
-            </div>
-            <p class="hero-tags">Sites · WhatsApp · CRM · Sistemas · Aplicações</p>
+  <main id="conteudo">
+    <section class="hero">
+      <div class="hero-noise" aria-hidden="true"></div>
+      <div class="petal petal--one" aria-hidden="true"></div>
+      <div class="petal petal--two" aria-hidden="true"></div>
+      <div class="petal petal--three" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <span class="eyebrow"><span class="status-dot"></span> Peônia Software Solutions</span>
+          <h1>Tecnologia para <span>criar, conectar</span> e simplificar.</h1>
+          <p class="hero-lead">Desenvolvemos produtos digitais, automações e sistemas inteligentes que unem tecnologia, clareza e cuidado humano.</p>
+          <div class="hero-actions">
+            <a class="button button--primary button--large" href="#projetos">Conheça nossos projetos
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+            </a>
+            <a class="button button--ghost button--large" href="#servicos">Como trabalhamos</a>
+          </div>
+          <div class="hero-meta" aria-label="Áreas de atuação">
+            <span>IA aplicada</span><span>Sistemas sob medida</span><span>Produtos digitais</span>
           </div>
         </div>
-      </section>
 
-      <section class="section section-light">
-        <div class="container">
-          <div class="section-heading narrow" data-reveal>
-            <p class="eyebrow">O que fazemos</p>
-            <h2>Presença digital, atendimento e operação trabalhando juntos.</h2>
-          </div>
-          <div class="pillar-grid" data-render="servicePillars"></div>
-        </div>
-      </section>
-
-      <section class="section routine-section">
-        <div class="container routine-grid">
-          <div class="section-heading" data-reveal>
-            <p class="eyebrow">Rotina mais leve</p>
-            <h2>Do primeiro clique ao acompanhamento, tudo mais organizado.</h2>
-            <p>Conectamos presença digital, atendimento e gestão para que cada contato não se perca no caminho.</p>
-          </div>
-          <div class="routine-flow" data-render="routineFlow"></div>
-        </div>
-      </section>
-
-      <section class="section section-dark services-band">
-        <div class="container">
-          <div class="section-heading split-heading" data-reveal>
+        <div class="hero-visual reveal reveal--delay" aria-label="Visão conceitual dos produtos Peônia">
+          <div class="visual-orbit visual-orbit--outer" aria-hidden="true"></div>
+          <div class="visual-orbit visual-orbit--inner" aria-hidden="true"></div>
+          <div class="brand-core">
+            <div class="brand-core__glow" aria-hidden="true"></div>
+            <img src="assets/peonia-symbol-white.png" alt="" aria-hidden="true" />
             <div>
-              <p class="eyebrow">Serviços principais</p>
-              <h2>Projetos digitais com cara de produto, não de improviso.</h2>
+              <strong>Inteligência calma</strong>
+              <span>Tecnologia que aproxima</span>
             </div>
-            <p>Estruturamos o essencial para empresas e profissionais que precisam apresentar melhor, responder melhor e acompanhar melhor.</p>
           </div>
-          <div class="service-detail-grid" data-render="servicesPreview"></div>
-          <div class="section-actions">
-            <a class="button button-secondary" href="servicos.html">Ver todos os detalhes</a>
-          </div>
+          <article class="floating-card floating-card--one">
+            <span class="product-icon product-icon--cyan">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h2l2-5 3 10 3-8 2 3h4"/></svg>
+            </span>
+            <div><small>Produto</small><strong>Transcreve Aí</strong><span>Áudio, texto e inteligência</span></div>
+          </article>
+          <article class="floating-card floating-card--two">
+            <span class="product-icon product-icon--blue">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 3 21v-5a8 8 0 1 1 4 1Z"/></svg>
+            </span>
+            <div><small>Produto</small><strong>Diz Aí</strong><span>Comunicação mais acessível</span></div>
+          </article>
+          <article class="floating-card floating-card--three">
+            <span class="product-icon product-icon--indigo">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h4v4H6zM14 4h4v4h-4zM10 16h4v4h-4zM8 8l4 8m4-8-4 8"/></svg>
+            </span>
+            <div><small>Plataforma</small><strong>Peônia CRM</strong><span>Conexões que geram valor</span></div>
+          </article>
         </div>
-      </section>
-
-      <section class="section section-light">
-        <div class="container">
-          <div class="section-heading split-heading" data-reveal>
-            <div>
-              <p class="eyebrow">Exemplos e templates</p>
-              <h2>Demonstrações visuais para pensar possibilidades reais.</h2>
-            </div>
-            <p>Projetos conceituais mostram formatos de presença digital sem sugerir clientes ou resultados reais.</p>
-          </div>
-          <div class="showcase-grid" data-render="examplesPreview"></div>
-          <div class="section-actions">
-            <a class="button button-ghost" href="exemplos.html">Explorar exemplos</a>
-          </div>
-        </div>
-      </section>
-
-      <section class="section products-slice">
-        <div class="container">
-          <div class="section-heading split-heading" data-reveal>
-            <div>
-              <p class="eyebrow">Produtos próprios</p>
-              <h2>Ideias em desenvolvimento dentro da Peonia.</h2>
-            </div>
-            <p>Produtos e conceitos aparecem com status claro para evitar promessa antes da hora.</p>
-          </div>
-          <div class="product-strip" data-render="productsPreview"></div>
-          <div class="section-actions">
-            <a class="button button-ghost" href="produtos.html">Ver produtos</a>
-          </div>
-        </div>
-      </section>
-
-      <section class="section section-light process-section">
-        <div class="container">
-          <div class="section-heading narrow" data-reveal>
-            <p class="eyebrow">Como trabalhamos</p>
-            <h2>Uma sequência simples para sair do pedido solto e chegar em solução útil.</h2>
-          </div>
-          <div class="process-grid" data-render="processSteps"></div>
-        </div>
-      </section>
-
-      <section class="section cta-section">
-        <div class="container">
-          <div class="cta-panel" data-reveal>
-            <p class="eyebrow">Contato</p>
-            <h2>Tem uma ideia ou processo que precisa sair do improviso?</h2>
-            <p>Conte o que você quer melhorar. A Peonia ajuda a transformar necessidade em solução digital.</p>
-            <a class="button button-primary" href="contato.html" data-contact-link>Falar com a Peonia</a>
-          </div>
-        </div>
-      </section>
-    </main>
-
-    <footer class="site-footer">
-      <div class="container footer-grid">
-        <div class="footer-brand">
-          <a class="brand" href="index.html" aria-label="Peonia - página inicial">
-            <img src="assets/svg/peonia-mark.svg" width="36" height="36" alt="" aria-hidden="true">
-            <span>Peonia</span>
-          </a>
-          <p>Software, automação e presença digital para organizar atendimento, processos e experiências.</p>
-        </div>
-        <nav aria-label="Navegação do rodapé">
-          <h2>Mapa</h2>
-          <a href="servicos.html">Serviços</a>
-          <a href="exemplos.html">Exemplos</a>
-          <a href="produtos.html">Produtos</a>
-          <a href="sobre.html">Sobre</a>
-          <a href="contato.html">Contato</a>
-        </nav>
-        <nav aria-label="Serviços no rodapé">
-          <h2>Serviços</h2>
-          <a href="servicos.html#sites">Sites e landing pages</a>
-          <a href="servicos.html#automacao">Automação de WhatsApp</a>
-          <a href="servicos.html#crm">CRM e leads</a>
-          <a href="servicos.html#sistemas">Sistemas sob medida</a>
-        </nav>
-        <nav aria-label="Informações legais">
-          <h2>Legal</h2>
-          <a href="politica-de-privacidade.html">Política de privacidade</a>
-          <a href="termos-de-uso.html">Termos de uso</a>
-        </nav>
       </div>
-    </footer>
+      <div class="container hero-bottom">
+        <p>Uma marca construída sobre <strong>conexões, evolução e inteligência compartilhada.</strong></p>
+        <a href="#servicos" class="scroll-cue" aria-label="Ir para serviços"><span></span></a>
+      </div>
+    </section>
 
-    <script src="assets/js/config.js"></script>
-    <script src="assets/js/data.js"></script>
-    <script src="assets/js/main.js"></script>
-  </body>
+    <section class="section section--soft" id="servicos">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div><span class="section-kicker">O que construímos</span><h2>Soluções digitais pensadas para funcionar de verdade.</h2></div>
+          <p>Da primeira ideia à evolução contínua, combinamos estratégia, design e desenvolvimento em uma experiência clara e consistente.</p>
+        </div>
+        <div class="service-grid">
+          <article class="service-card reveal">
+            <span class="service-number">01</span>
+            <div class="service-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H4zM8 20h8M12 16v4"/></svg></div>
+            <h3>Sites e experiências digitais</h3>
+            <p>Interfaces rápidas, acessíveis e alinhadas à identidade de cada negócio.</p>
+            <a href="#projetos">Ver aplicações <span>↗</span></a>
+          </article>
+          <article class="service-card reveal reveal--delay-1">
+            <span class="service-number">02</span>
+            <div class="service-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10H7zM3 12h4m10 0h4M12 3v4m0 10v4M5.6 5.6 8 8m8 8 2.4 2.4M18.4 5.6 16 8m-8 8-2.4 2.4"/></svg></div>
+            <h3>Automações inteligentes</h3>
+            <p>Fluxos que conectam ferramentas, reduzem trabalho repetitivo e melhoram o atendimento.</p>
+            <a href="#contato">Explorar possibilidades <span>↗</span></a>
+          </article>
+          <article class="service-card reveal reveal--delay-2">
+            <span class="service-number">03</span>
+            <div class="service-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v12H4zM8 10h8M8 14h5"/></svg></div>
+            <h3>Sistemas e plataformas</h3>
+            <p>Produtos sob medida, CRMs e aplicações que organizam processos e informação.</p>
+            <a href="#produtos">Conhecer produtos <span>↗</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projetos">
+      <div class="container">
+        <div class="section-heading section-heading--compact reveal">
+          <div><span class="section-kicker">Projetos selecionados</span><h2>Clareza no visual. Intenção em cada detalhe.</h2></div>
+          <a class="text-link" href="#contato">Conversar sobre um projeto <span>↗</span></a>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card project-card--featured reveal">
+            <div class="project-preview project-preview--dental">
+              <div class="browser-bar"><span></span><span></span><span></span></div>
+              <div class="mock-page mock-page--clinic">
+                <div class="mock-nav"><b>Clínica</b><i></i><i></i><i></i><button>Agendar</button></div>
+                <div class="mock-hero"><div><small>Cuidado próximo</small><strong>Seu sorriso merece uma experiência completa.</strong><span></span><span></span><button>Agende sua consulta</button></div><div class="mock-photo"></div></div>
+              </div>
+            </div>
+            <div class="project-content">
+              <div class="project-tags"><span>Website</span><span>Saúde</span><span>Conversão</span></div>
+              <h3>Portfólio para clínica odontológica</h3>
+              <p>Experiência premium e acolhedora com foco em confiança, informação e agendamento.</p>
+              <a href="#contato" aria-label="Ver conceito do projeto odontológico"><span>Ver conceito</span><i>↗</i></a>
+            </div>
+          </article>
+
+          <article class="project-card reveal reveal--delay-1">
+            <div class="project-preview project-preview--psy">
+              <div class="psy-orb"></div><div class="psy-line psy-line--one"></div><div class="psy-line psy-line--two"></div>
+              <div class="psy-card"><small>Atendimento humano</small><strong>Um espaço seguro para cuidar da mente.</strong><button>Conheça a especialista</button></div>
+            </div>
+            <div class="project-content">
+              <div class="project-tags"><span>Website</span><span>Saúde mental</span></div>
+              <h3>Portfólio para psiquiatria</h3>
+              <p>Presença digital sóbria, humana e confiável para uma especialista.</p>
+              <a href="#contato"><span>Ver conceito</span><i>↗</i></a>
+            </div>
+          </article>
+
+          <article class="project-card reveal reveal--delay-2">
+            <div class="project-preview project-preview--ai">
+              <div class="wave wave--1"></div><div class="wave wave--2"></div><div class="wave wave--3"></div>
+              <div class="ai-panel">
+                <span class="ai-dot"></span><small>Transcrição em tempo real</small>
+                <p><b>00:18</b> A tecnologia pode tornar a comunicação mais clara e acessível...</p>
+                <div class="ai-progress"><i></i></div>
+              </div>
+            </div>
+            <div class="project-content">
+              <div class="project-tags"><span>IA</span><span>Áudio</span><span>SaaS</span></div>
+              <h3>Transcreve Aí</h3>
+              <p>Produto de transcrição e tradução pensado para velocidade, legibilidade e inclusão.</p>
+              <a href="#produtos"><span>Conhecer produto</span><i>↗</i></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section products-section" id="produtos">
+      <div class="products-pattern" aria-hidden="true"></div>
+      <div class="container products-layout">
+        <div class="products-copy reveal">
+          <span class="section-kicker section-kicker--light">Ecossistema Peônia</span>
+          <h2>Produtos próprios, conectados pela mesma inteligência.</h2>
+          <p>Cada solução tem função e personalidade próprias, com uma assinatura visual discreta da marca-mãe.</p>
+          <a class="button button--light button--large" href="#contato">Acompanhar lançamentos</a>
+        </div>
+        <div class="product-stack">
+          <article class="product-row reveal">
+            <span class="product-row__icon product-row__icon--cyan"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h3l2-5 4 10 3-8 2 3h4"/></svg></span>
+            <div><small>Em desenvolvimento</small><h3>Transcreve Aí <em>by Peônia</em></h3><p>Transcrição e tradução de voz com experiência simples e responsiva.</p></div>
+            <span class="product-row__arrow">↗</span>
+          </article>
+          <article class="product-row reveal reveal--delay-1">
+            <span class="product-row__icon product-row__icon--blue"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 3 21v-5a8 8 0 1 1 4 1Z"/></svg></span>
+            <div><small>Planejado</small><h3>Diz Aí <em>by Peônia</em></h3><p>Ferramentas de comunicação acessível para pessoas e organizações.</p></div>
+            <span class="product-row__arrow">↗</span>
+          </article>
+          <article class="product-row reveal reveal--delay-2">
+            <span class="product-row__icon product-row__icon--indigo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h5v5H5zM14 5h5v5h-5zM9.5 15h5v5h-5zM10 8h4m-2 2v5"/></svg></span>
+            <div><small>Planejado</small><h3>Peônia CRM</h3><p>Relacionamento, atendimento e automação em uma plataforma integrada.</p></div>
+            <span class="product-row__arrow">↗</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--soft" id="sobre">
+      <div class="container about-grid">
+        <div class="about-visual reveal">
+          <div class="about-symbol"><img src="assets/peonia-symbol-indigo.png" alt="Símbolo abstrato de cinco pétalas da Peônia" /></div>
+          <div class="about-module about-module--1"></div><div class="about-module about-module--2"></div><div class="about-module about-module--3"></div>
+        </div>
+        <div class="about-copy reveal reveal--delay">
+          <span class="section-kicker">Sobre a marca</span>
+          <h2>Tecnologia com inteligência, proximidade e cuidado humano.</h2>
+          <p>A Peônia nasce da união entre tecnologia, inteligência artificial e cuidado humano. Criamos soluções digitais capazes de transformar experiências, conectar pessoas e impulsionar inovação.</p>
+          <div class="values-grid">
+            <div><strong>Clareza</strong><span>Soluções simples de entender e usar.</span></div>
+            <div><strong>Conexão</strong><span>Sistemas, pessoas e ideias trabalhando juntos.</span></div>
+            <div><strong>Evolução</strong><span>Produtos preparados para aprender e crescer.</span></div>
+            <div><strong>Cuidado</strong><span>Tecnologia desenhada para contextos reais.</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contato">
+      <div class="container contact-card reveal">
+        <div class="contact-symbol" aria-hidden="true"><img src="assets/peonia-symbol-white.png" alt="" /></div>
+        <div>
+          <span class="section-kicker section-kicker--light">Vamos construir juntos?</span>
+          <h2>Transforme uma ideia em uma experiência digital clara e inteligente.</h2>
+        </div>
+        <a class="button button--light button--large" href="mailto:contato@peonia.com.br">Iniciar uma conversa <span>↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand"><img src="assets/peonia-logo-white.png" alt="Peônia" /><p>Tecnologia para criar, conectar e simplificar.</p></div>
+      <div><strong>Navegação</strong><a href="#servicos">Serviços</a><a href="#projetos">Projetos</a><a href="#produtos">Produtos</a></div>
+      <div><strong>Contato</strong><a href="mailto:contato@peonia.com.br">contato@peonia.com.br</a><a href="#inicio">Teresina, PI</a></div>
+      <div><strong>Redes</strong><a href="#">Instagram</a><a href="#">LinkedIn</a><a href="#">GitHub</a></div>
+    </div>
+    <div class="container footer-bottom"><span>© 2026 Peônia Software Solutions.</span><span>Inteligência calma, tecnologia humana.</span></div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
 </html>
-
