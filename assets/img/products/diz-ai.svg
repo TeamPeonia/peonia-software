@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+  <title id="title">Mockup conceitual do Diz Aí</title>
+  <desc id="desc">Interface conceitual para transformar gravações e arquivos em textos organizados.</desc>
+  <rect width="960" height="600" fill="#F6FAFC"/>
+  <rect x="86" y="74" width="788" height="452" rx="18" fill="#FFFFFF" stroke="#DCE8ED"/>
+  <rect x="122" y="112" width="190" height="34" rx="17" fill="#F06292"/>
+  <text x="144" y="136" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="18" font-weight="800">Em desenvolvimento</text>
+  <text x="122" y="206" fill="#08111F" font-family="Arial, sans-serif" font-size="42" font-weight="800">Diz Aí</text>
+  <rect x="122" y="244" width="300" height="18" rx="9" fill="#667085" opacity="0.3"/>
+  <rect x="122" y="276" width="240" height="18" rx="9" fill="#667085" opacity="0.22"/>
+  <rect x="122" y="348" width="230" height="74" rx="12" fill="#08111F"/>
+  <circle cx="160" cy="385" r="18" fill="#25D0E6"/>
+  <path d="M157 376v18l15-9Z" fill="#08111F"/>
+  <rect x="202" y="376" width="110" height="16" rx="8" fill="#FFFFFF" opacity="0.72"/>
+  <rect x="512" y="126" width="262" height="348" rx="16" fill="#0E1A2F"/>
+  <rect x="544" y="166" width="154" height="16" rx="8" fill="#FFFFFF" opacity="0.84"/>
+  <rect x="544" y="218" width="188" height="14" rx="7" fill="#FFFFFF" opacity="0.42"/>
+  <rect x="544" y="254" width="156" height="14" rx="7" fill="#FFFFFF" opacity="0.32"/>
+  <rect x="544" y="290" width="196" height="14" rx="7" fill="#FFFFFF" opacity="0.28"/>
+  <rect x="544" y="360" width="96" height="38" rx="8" fill="#9B7BFF"/>
+  <circle cx="740" cy="184" r="46" fill="#F06292" opacity="0.28"/>
+</svg>

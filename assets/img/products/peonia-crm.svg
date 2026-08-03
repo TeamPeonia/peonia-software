@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+  <title id="title">Mockup conceitual do Peonia CRM</title>
+  <desc id="desc">Interface conceitual simples de CRM com contatos, oportunidades e status de atendimento.</desc>
+  <rect width="960" height="600" fill="#0E1A2F"/>
+  <rect x="82" y="74" width="796" height="452" rx="18" fill="#08111F" stroke="#243555"/>
+  <rect x="120" y="112" width="170" height="34" rx="17" fill="#9B7BFF"/>
+  <text x="164" y="136" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="18" font-weight="800">Conceito</text>
+  <text x="120" y="206" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="42" font-weight="800">Peonia CRM</text>
+  <rect x="120" y="256" width="202" height="206" rx="14" fill="#14243D"/>
+  <rect x="354" y="256" width="202" height="206" rx="14" fill="#14243D"/>
+  <rect x="588" y="256" width="202" height="206" rx="14" fill="#14243D"/>
+  <rect x="146" y="286" width="92" height="16" rx="8" fill="#25D0E6"/>
+  <rect x="380" y="286" width="122" height="16" rx="8" fill="#F06292"/>
+  <rect x="614" y="286" width="82" height="16" rx="8" fill="#9B7BFF"/>
+  <rect x="146" y="334" width="146" height="44" rx="8" fill="#FFFFFF" opacity="0.1"/>
+  <rect x="146" y="394" width="120" height="44" rx="8" fill="#FFFFFF" opacity="0.08"/>
+  <rect x="380" y="334" width="146" height="44" rx="8" fill="#FFFFFF" opacity="0.1"/>
+  <rect x="380" y="394" width="120" height="44" rx="8" fill="#FFFFFF" opacity="0.08"/>
+  <rect x="614" y="334" width="146" height="44" rx="8" fill="#FFFFFF" opacity="0.1"/>
+  <rect x="614" y="394" width="120" height="44" rx="8" fill="#FFFFFF" opacity="0.08"/>
+</svg>

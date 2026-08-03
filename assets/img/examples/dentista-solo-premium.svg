@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+  <title id="title">Mockup do template Dentista Solo Premium</title>
+  <desc id="desc">Interface demonstrativa de site odontológico com seções de apresentação, serviços e contato.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="960" y2="600" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F6FAFC"/>
+      <stop offset="1" stop-color="#DDF7FB"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="600" fill="url(#bg)"/>
+  <rect x="76" y="70" width="808" height="460" rx="18" fill="#FFFFFF" stroke="#DCE8ED"/>
+  <rect x="76" y="70" width="808" height="76" rx="18" fill="#08111F"/>
+  <circle cx="124" cy="108" r="18" fill="#25D0E6"/>
+  <rect x="166" y="98" width="140" height="18" rx="9" fill="#FFFFFF" opacity="0.92"/>
+  <rect x="632" y="96" width="84" height="14" rx="7" fill="#FFFFFF" opacity="0.46"/>
+  <rect x="740" y="93" width="104" height="20" rx="10" fill="#25D0E6"/>
+  <rect x="118" y="190" width="330" height="34" rx="17" fill="#08111F"/>
+  <rect x="118" y="244" width="396" height="18" rx="9" fill="#667085" opacity="0.32"/>
+  <rect x="118" y="276" width="320" height="18" rx="9" fill="#667085" opacity="0.24"/>
+  <rect x="118" y="332" width="132" height="42" rx="8" fill="#25D0E6"/>
+  <rect x="270" y="332" width="122" height="42" rx="8" fill="#F6FAFC" stroke="#DCE8ED"/>
+  <rect x="574" y="182" width="220" height="242" rx="18" fill="#0E1A2F"/>
+  <circle cx="684" cy="272" r="58" fill="#25D0E6" opacity="0.2"/>
+  <path d="M684 209c31 21 34 56 3 77-31-21-34-56-3-77Z" fill="#25D0E6"/>
+  <path d="M747 272c-21 31-56 34-77 3 21-31 56-34 77-3Z" fill="#9B7BFF"/>
+  <path d="M684 335c-31-21-34-56-3-77 31 21 34 56 3 77Z" fill="#F06292"/>
+  <path d="M621 272c21-31 56-34 77-3-21 31-56 34-77 3Z" fill="#9B7BFF" opacity="0.78"/>
+  <rect x="596" y="364" width="176" height="16" rx="8" fill="#FFFFFF" opacity="0.78"/>
+  <rect x="622" y="392" width="126" height="13" rx="7" fill="#FFFFFF" opacity="0.42"/>
+  <rect x="118" y="430" width="160" height="62" rx="10" fill="#F6FAFC" stroke="#DCE8ED"/>
+  <rect x="304" y="430" width="160" height="62" rx="10" fill="#F6FAFC" stroke="#DCE8ED"/>
+  <rect x="490" y="430" width="160" height="62" rx="10" fill="#F6FAFC" stroke="#DCE8ED"/>
+  <rect x="676" y="430" width="160" height="62" rx="10" fill="#F6FAFC" stroke="#DCE8ED"/>
+  <text x="118" y="166" fill="#25D0E6" font-family="Arial, sans-serif" font-size="18" font-weight="700">Template demonstrativo</text>
+  <text x="118" y="218" fill="#08111F" font-family="Arial, sans-serif" font-size="32" font-weight="800">Dentista Solo Premium</text>
+</svg>
