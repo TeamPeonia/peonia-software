@@ -38,6 +38,9 @@ menuToggle.addEventListener('click', () => {
 });
 
 mobileNav.querySelectorAll('a').forEach(link => link.addEventListener('click', closeMenu));
+document.addEventListener('keydown', (event) => {
+  if (event.key === 'Escape') closeMenu();
+});
 window.addEventListener('resize', () => { if (window.innerWidth > 1024) closeMenu(); });
 window.addEventListener('scroll', () => header.classList.toggle('scrolled', window.scrollY > 12), { passive: true });
 

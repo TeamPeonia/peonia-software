@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Converse com a Peônia sobre seu próximo projeto digital." />
+  <title>Contato — Peônia Software Solutions</title>
+  <link rel="icon" href="assets/peonia-symbol-indigo.png" /><link rel="stylesheet" href="styles.css" />
+</head>
+<body class="inner-page">
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <header class="site-header" id="inicio"><div class="container nav-shell"><a class="brand" href="index.html" aria-label="Peônia — início"><img class="brand-logo brand-logo--light" src="assets/peonia-logo-graphite.png" alt="Peônia" /><img class="brand-logo brand-logo--dark" src="assets/peonia-logo-white.png" alt="Peônia" /></a><nav class="nav-links" aria-label="Navegação principal"><a href="servicos.html">Serviços</a><a href="index.html#projetos">Projetos</a><a href="index.html#produtos">Produtos</a><a href="index.html#sobre">Sobre</a></nav><div class="nav-actions"><button class="icon-button" id="themeToggle" type="button" aria-label="Alternar tema" aria-pressed="false"><svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v2m0 14v2M3 12h2m14 0h2M5.64 5.64l1.42 1.42m9.88 9.88 1.42 1.42M18.36 5.64l-1.42 1.42M7.06 16.94l-1.42 1.42M16 12a4 4 0 1 1-8 0 4 4 0 0 1 8 0Z"/></svg><svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 15.2A8 8 0 0 1 8.8 4 8.5 8.5 0 1 0 20 15.2Z"/></svg></button><a class="button button--small button--primary" href="contato.html" aria-current="page">Falar com a Peônia</a><button class="menu-button" id="menuToggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobileNav"><span></span><span></span><span></span></button></div></div><nav class="mobile-nav" id="mobileNav" aria-label="Navegação móvel"><a href="servicos.html">Serviços</a><a href="index.html#projetos">Projetos</a><a href="index.html#produtos">Produtos</a><a href="index.html#sobre">Sobre</a><a class="button button--primary" href="contato.html">Falar com a Peônia</a></nav></header>
+
+  <main id="conteudo">
+    <section class="contact-page section">
+      <div class="container contact-page__grid">
+        <div class="contact-intro reveal"><span class="section-kicker">Vamos conversar</span><h1>Conte um pouco sobre o que você precisa.</h1><p>Preencha os campos e, ao concluir, abriremos uma mensagem pronta no WhatsApp da Peônia. Nenhum dado é armazenado neste site.</p><div class="contact-direct"><strong>Prefere falar por e-mail?</strong><a data-contact-email href="mailto:peoniasoftware@gmail.com">peoniasoftware@gmail.com</a></div></div>
+        <form class="contact-form reveal reveal--delay" id="contactForm">
+          <div class="form-grid"><label><span>Nome</span><input type="text" name="nome" autocomplete="name" required /></label><label><span>Empresa <small>opcional</small></span><input type="text" name="empresa" autocomplete="organization" /></label><label><span>E-mail</span><input type="email" name="email" autocomplete="email" required /></label><label><span>WhatsApp</span><input type="tel" name="whatsapp" autocomplete="tel" inputmode="tel" placeholder="(86) 99999-9999" required /></label><label class="form-field--wide"><span>Tipo de projeto</span><select name="tipo" required><option value="" selected disabled>Selecione uma opção</option><option>Site</option><option>Automação</option><option>CRM</option><option>Sistema</option><option>Integração</option><option>Ainda não sei</option></select></label><label class="form-field--wide"><span>Mensagem</span><textarea name="mensagem" rows="6" placeholder="Conte o contexto, a necessidade ou a ideia do projeto." required></textarea></label></div>
+          <p class="form-note">Ao continuar, você será direcionado ao WhatsApp para revisar e enviar a mensagem.</p><button class="button button--primary button--large" type="submit">Concluir contato <span>↗</span></button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-grid"><div class="footer-brand"><img src="assets/peonia-logo-white.png" alt="Peônia" /><p>Tecnologia para criar, conectar e simplificar.</p></div><div><strong>Navegação</strong><a href="servicos.html">Serviços</a><a href="index.html#projetos">Projetos</a><a href="index.html#produtos">Produtos</a></div><div><strong>Contato</strong><a data-contact-email href="mailto:peoniasoftware@gmail.com">peoniasoftware@gmail.com</a><a href="index.html">Teresina, PI</a></div><div><strong>Redes</strong><a data-instagram href="https://www.instagram.com/peoniasoftwares" target="_blank" rel="noopener noreferrer">Instagram</a></div><div><strong>Legal</strong><a href="privacidade.html">Política de privacidade</a><a href="termos.html">Termos de uso</a></div></div><div class="container footer-bottom"><span>© 2026 Peônia Software Solutions.</span><span>Inteligência calma, tecnologia humana.</span></div></footer>
+  <script src="config.js"></script><script src="script.js"></script><script src="contact.js"></script>
+</body>
+</html>
