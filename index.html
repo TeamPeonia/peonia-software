@@ -20,7 +20,7 @@
 
       <nav class="nav-links" aria-label="Navegação principal">
         <a href="servicos.html">Serviços</a>
-        <a href="#projetos">Projetos</a>
+        <a href="projetos.html">Projetos</a>
         <a href="#produtos">Produtos</a>
         <a href="#sobre">Sobre</a>
       </nav>
@@ -38,7 +38,7 @@
     </div>
     <nav class="mobile-nav" id="mobileNav" aria-label="Navegação móvel">
       <a href="servicos.html">Serviços</a>
-      <a href="#projetos">Projetos</a>
+      <a href="projetos.html">Projetos</a>
       <a href="#produtos">Produtos</a>
       <a href="#sobre">Sobre</a>
       <a class="button button--primary" href="contato.html">Falar com a Peônia</a>
@@ -57,7 +57,7 @@
           <h1>Tecnologia para <span>criar, conectar</span> e simplificar.</h1>
           <p class="hero-lead">Desenvolvemos produtos digitais, automações e sistemas inteligentes que unem tecnologia, clareza e cuidado humano.</p>
           <div class="hero-actions">
-            <a class="button button--primary button--large" href="#projetos">Conheça nossos projetos
+            <a class="button button--primary button--large" href="projetos.html">Conheça nossos projetos
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
             </a>
             <a class="button button--ghost button--large" href="servicos.html">Conhecer serviços</a>
@@ -131,56 +131,13 @@
       <div class="container">
         <div class="section-heading section-heading--compact reveal">
           <div><span class="section-kicker">Projetos selecionados</span><h2>Clareza no visual. Intenção em cada detalhe.</h2></div>
-          <a class="text-link" href="contato.html">Conversar sobre um projeto <span>↗</span></a>
+          <div class="section-heading__actions">
+            <a class="text-link" href="projetos.html">Ver todos os projetos <span>↗</span></a>
+            <a class="text-link text-link--muted" href="contato.html">Conversar sobre um projeto <span>↗</span></a>
+          </div>
         </div>
 
-        <div class="projects-grid">
-          <article class="project-card project-card--featured reveal">
-            <div class="project-preview project-preview--dental">
-              <div class="browser-bar"><span></span><span></span><span></span></div>
-              <div class="mock-page mock-page--clinic">
-                <div class="mock-nav"><b>Clínica</b><i></i><i></i><i></i><button>Agendar</button></div>
-                <div class="mock-hero"><div><small>Cuidado próximo</small><strong>Seu sorriso merece uma experiência completa.</strong><span></span><span></span><button>Agende sua consulta</button></div><div class="mock-photo"></div></div>
-              </div>
-            </div>
-            <div class="project-content">
-              <div class="project-tags"><span>Website</span><span>Saúde</span><span>Conversão</span></div>
-              <h3>Portfólio para médicos</h3>
-              <p>Experiência premium e acolhedora com foco em confiança, informação e agendamento.</p>
-              <a href="contato.html" aria-label="Conversar sobre um projeto de portfólio para médicos"><span>Conversar sobre o projeto</span><i>↗</i></a>
-            </div>
-          </article>
-
-          <article class="project-card reveal reveal--delay-1">
-            <div class="project-preview project-preview--psy">
-              <div class="psy-orb"></div><div class="psy-line psy-line--one"></div><div class="psy-line psy-line--two"></div>
-              <div class="psy-card"><small>Atendimento humano</small><strong>Um espaço seguro para cuidar da mente.</strong><button>Conheça a especialista</button></div>
-            </div>
-            <div class="project-content">
-              <div class="project-tags"><span>Website</span><span>Saúde mental</span></div>
-              <h3>Portfólio para psiquiatria</h3>
-              <p>Presença digital sóbria, humana e confiável para uma especialista.</p>
-              <a href="contato.html"><span>Conversar sobre o projeto</span><i>↗</i></a>
-            </div>
-          </article>
-
-          <article class="project-card reveal reveal--delay-2">
-            <div class="project-preview project-preview--ai">
-              <div class="wave wave--1"></div><div class="wave wave--2"></div><div class="wave wave--3"></div>
-              <div class="ai-panel">
-                <span class="ai-dot"></span><small>Transcrição em tempo real</small>
-                <p><b>00:18</b> A tecnologia pode tornar a comunicação mais clara e acessível...</p>
-                <div class="ai-progress"><i></i></div>
-              </div>
-            </div>
-            <div class="project-content">
-              <div class="project-tags"><span>IA</span><span>Áudio</span><span>SaaS</span></div>
-              <h3>TranscreveAI</h3>
-              <p>Produto de transcrição e tradução pensado para velocidade, legibilidade e inclusão.</p>
-              <a href="#produtos"><span>Conhecer produto</span><i>↗</i></a>
-            </div>
-          </article>
-        </div>
+        <div class="projects-grid" data-project-grid data-limit="3" data-layout="featured"></div>
       </div>
     </section>
 
@@ -253,7 +210,7 @@
   <footer class="site-footer">
     <div class="container footer-grid">
       <div class="footer-brand"><img src="assets/peonia-logo-white.png" alt="Peônia" /><p>Tecnologia para criar, conectar e simplificar.</p></div>
-      <div><strong>Navegação</strong><a href="servicos.html">Serviços</a><a href="#projetos">Projetos</a><a href="#produtos">Produtos</a></div>
+      <div><strong>Navegação</strong><a href="servicos.html">Serviços</a><a href="projetos.html">Projetos</a><a href="#produtos">Produtos</a></div>
       <div><strong>Contato</strong><a data-contact-email href="mailto:peoniasoftware@gmail.com">peoniasoftware@gmail.com</a><a href="#inicio">Teresina, PI</a></div>
       <div><strong>Redes</strong><a data-instagram href="https://www.instagram.com/peoniasoftwares" target="_blank" rel="noopener noreferrer">Instagram</a></div>
       <div><strong>Legal</strong><a href="privacidade.html">Política de privacidade</a><a href="termos.html">Termos de uso</a></div>
@@ -261,6 +218,8 @@
     <div class="container footer-bottom"><span>© 2026 Peônia Software Solutions.</span><span>Inteligência calma, tecnologia humana.</span></div>
   </footer>
 
+  <script src="projects-data.js"></script>
+  <script src="projects-render.js"></script>
   <script src="config.js"></script>
   <script src="script.js"></script>
 </body>
