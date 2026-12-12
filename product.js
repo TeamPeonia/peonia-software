@@ -9,7 +9,8 @@ const products = {
   },
   dizai: {
     name: "DizAI",
-    description: "Ferramentas de comunicação acessível pensadas para pessoas e organizações."
+    description: "Ferramentas de comunicação acessível pensadas para pessoas e organizações.",
+    privacy: "dizai/privacidade.html"
   },
   "peonia-crm": {
     name: "Peônia CRM",
@@ -26,3 +27,10 @@ const product = products[productKey] || {
 document.querySelector("[data-product-name]").textContent = product.name;
 document.querySelector("[data-product-description]").textContent = product.description;
 document.title = `${product.name} — Em andamento | Peônia`;
+
+if (product.privacy) {
+  const privacyLink = document.querySelector("[data-product-privacy]");
+  privacyLink.href = product.privacy;
+  privacyLink.firstElementChild.textContent = `Política de privacidade do ${product.name}`;
+  privacyLink.hidden = false;
+}
