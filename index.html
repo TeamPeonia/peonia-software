@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="pt-BR" data-theme="light">
+<html lang="pt-BR">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="Esboço de interface do website portfólio da Peônia Software Solutions." />
-  <title>Peônia — Tecnologia para criar, conectar e simplificar</title>
+  <meta name="description" content="Arquivo digital da Peônia: distribuição do aplicativo DizAI e seleção de projetos e demonstrações desenvolvidas anteriormente." />
+  <title>Peônia — Arquivo digital, DizAI e projetos</title>
   <link rel="icon" href="assets/peonia-symbol-indigo.png" />
   <link rel="stylesheet" href="styles.css" />
 </head>
@@ -13,214 +13,231 @@
 
   <header class="site-header" id="inicio">
     <div class="container nav-shell">
-      <a class="brand" href="#inicio" aria-label="Peônia — início">
-        <img class="brand-logo brand-logo--light" src="assets/peonia-logo-graphite.png" alt="Peônia" />
-        <img class="brand-logo brand-logo--dark" src="assets/peonia-logo-white.png" alt="Peônia" />
-      </a>
+      <div class="brand-group">
+        <a class="brand" href="index.html" aria-label="Peônia — início">
+          <img class="brand-logo" src="assets/peonia-logo-indigo.png" alt="Peônia" width="142" height="34" />
+        </a>
+        <span class="brand-divider" aria-hidden="true"></span>
+        <span class="brand-tag">Arquivo digital</span>
+      </div>
 
       <nav class="nav-links" aria-label="Navegação principal">
-        <a href="servicos.html">Serviços</a>
+        <a href="index.html" aria-current="page">Início</a>
+        <a href="dizai/">DizAI</a>
         <a href="projetos.html">Projetos</a>
-        <a href="#produtos">Produtos</a>
-        <a href="#sobre">Sobre</a>
       </nav>
-
-      <div class="nav-actions">
-        <button class="icon-button" id="themeToggle" type="button" aria-label="Alternar tema" aria-pressed="false">
-          <svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v2m0 14v2M3 12h2m14 0h2M5.64 5.64l1.42 1.42m9.88 9.88 1.42 1.42M18.36 5.64l-1.42 1.42M7.06 16.94l-1.42 1.42M16 12a4 4 0 1 1-8 0 4 4 0 0 1 8 0Z"/></svg>
-          <svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 15.2A8 8 0 0 1 8.8 4 8.5 8.5 0 1 0 20 15.2Z"/></svg>
-        </button>
-        <a class="button button--small button--primary" href="contato.html">Falar com a Peônia</a>
-        <button class="menu-button" id="menuToggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobileNav">
-          <span></span><span></span><span></span>
-        </button>
-      </div>
     </div>
-    <nav class="mobile-nav" id="mobileNav" aria-label="Navegação móvel">
-      <a href="servicos.html">Serviços</a>
-      <a href="projetos.html">Projetos</a>
-      <a href="#produtos">Produtos</a>
-      <a href="#sobre">Sobre</a>
-      <a class="button button--primary" href="contato.html">Falar com a Peônia</a>
-    </nav>
   </header>
 
   <main id="conteudo">
-    <section class="hero">
-      <div class="hero-noise" aria-hidden="true"></div>
-      <div class="petal petal--one" aria-hidden="true"></div>
-      <div class="petal petal--two" aria-hidden="true"></div>
-      <div class="petal petal--three" aria-hidden="true"></div>
-      <div class="container hero-grid">
-        <div class="hero-copy reveal">
-          <span class="eyebrow"><span class="status-dot"></span> Peônia Software Solutions</span>
-          <h1>Tecnologia para <span>criar, conectar</span> e simplificar.</h1>
-          <p class="hero-lead">Desenvolvemos produtos digitais, automações e sistemas inteligentes que unem tecnologia, clareza e cuidado humano.</p>
-          <div class="hero-actions">
-            <a class="button button--primary button--large" href="projetos.html">Conheça nossos projetos
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
-            </a>
-            <a class="button button--ghost button--large" href="servicos.html">Conhecer serviços</a>
-          </div>
-          <div class="hero-meta" aria-label="Áreas de atuação">
-            <span>IA aplicada</span><span>Sistemas sob medida</span><span>Produtos digitais</span>
-          </div>
+    <section class="hero-band" aria-labelledby="hero-title">
+      <div class="container band-grid">
+        <div class="band-index">
+          <img class="hero-symbol" src="assets/peonia-symbol-indigo.png" alt="" aria-hidden="true" width="34" height="34" />
+          <span class="band-index__num">00 / Peônia</span>
+          <p class="band-index__note">Domínio preservado para distribuição de software e registro de projetos.</p>
         </div>
 
-        <div class="hero-visual reveal reveal--delay" aria-label="Visão conceitual dos produtos Peônia">
-          <div class="visual-orbit visual-orbit--outer" aria-hidden="true"></div>
-          <div class="visual-orbit visual-orbit--inner" aria-hidden="true"></div>
-          <div class="brand-core">
-            <div class="brand-core__glow" aria-hidden="true"></div>
-            <img src="assets/peonia-symbol-white.png" alt="" aria-hidden="true" />
-            <div>
-              <strong>Peônia</strong>
+        <div class="hero-body">
+          <h1 class="display-title" id="hero-title"><span class="accent">DizAI</span> e projetos desenvolvidos sob o nome Peônia.</h1>
+          <p class="lead">A Peônia encerrou suas atividades como empresa. Este endereço permanece ativo como arquivo digital para disponibilizar o aplicativo DizAI e preservar uma seleção de projetos e demonstrações de interface construídos nesse período.</p>
+          <div class="actions">
+            <a class="btn btn--primary" href="dizai/">Acessar página do DizAI <span aria-hidden="true">→</span></a>
+            <a class="text-link text-link--neutral" href="#projetos">Ver projetos preservados</a>
+          </div>
+          <div class="hero-meta-strip" aria-label="Resumo do endereço">
+            <span>Aplicativo em destaque: DizAI</span>
+            <span>3 demonstrações interativas</span>
+            <span>Sem operação comercial ativa</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="dizai" aria-labelledby="dizai-title">
+      <div class="container band-grid">
+        <div class="band-index">
+          <span class="band-index__num">01 / Aplicativo</span>
+          <p class="band-index__note">Prioridade funcional deste endereço.</p>
+        </div>
+
+        <div class="dizai-plate">
+          <div class="dizai-plate__editorial">
+            <span class="mono-label mono-label--inverse">Transcrição local · Sem cadastro</span>
+            <h2 id="dizai-title">DizAI</h2>
+            <p>Aplicativo desenvolvido para transcrever áudio em texto diretamente no dispositivo, sem enviar gravações para servidores externos e sem coletar estatísticas de uso.</p>
+
+            <dl class="dizai-facts">
+              <div>
+                <dt>Processamento</dt>
+                <dd>No próprio dispositivo</dd>
+              </div>
+              <div>
+                <dt>Conta e login</dt>
+                <dd>Não exigidos</dd>
+              </div>
+              <div>
+                <dt>Privacidade</dt>
+                <dd>Política publicada (07/12/2026)</dd>
+              </div>
+              <div>
+                <dt>Distribuição</dt>
+                <dd>Página dedicada em preparação de links</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="dizai-plate__dist">
+            <span class="mono-label mono-label--indigo">Distribuição e acesso</span>
+            <ul class="dist-list">
+              <li class="dist-list__row">
+                <strong>Download para computador (PC)</strong>
+                <span>Instalador oficial aguardando publicação do link confirmado.</span>
+              </li>
+              <li class="dist-list__row">
+                <strong>Lojas e plataformas externas</strong>
+                <span>Links de lojas serão exibidos assim que confirmados.</span>
+              </li>
+              <li class="dist-list__row">
+                <a href="dizai/privacidade.html">
+                  <span>Política de privacidade do DizAI</span>
+                  <span aria-hidden="true">↗</span>
+                </a>
+              </li>
+            </ul>
+            <div class="dizai-plate__cta">
+              <a class="btn btn--primary" href="dizai/">Abrir página do DizAI <span aria-hidden="true">→</span></a>
             </div>
           </div>
         </div>
       </div>
-      <div class="container hero-bottom">
-        <p>Uma marca construída sobre <strong>conexões, evolução e inteligência compartilhada.</strong></p>
-        <a href="#servicos" class="scroll-cue" aria-label="Ir para serviços"><span></span></a>
-      </div>
     </section>
 
-    <section class="section section--soft" id="servicos">
-      <div class="container">
-        <div class="section-heading reveal">
-          <div><span class="section-kicker">O que construímos</span><h2>Soluções digitais pensadas para funcionar de verdade.</h2></div>
-          <p>Da primeira ideia à evolução contínua, combinamos estratégia, design e desenvolvimento em uma experiência clara e consistente.</p>
-        </div>
-        <div class="service-grid service-grid--four">
-          <article class="service-card reveal">
-            <span class="service-number">01</span>
-            <div class="service-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H4zM8 20h8M12 16v4"/></svg></div>
-            <h3>Sites e experiências digitais</h3>
-            <p>Interfaces rápidas, acessíveis e alinhadas à identidade de cada negócio.</p>
-            <a href="servicos.html#sites">Ver detalhes <span>↗</span></a>
-          </article>
-          <article class="service-card reveal reveal--delay-1">
-            <span class="service-number">02</span>
-            <div class="service-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10H7zM3 12h4m10 0h4M12 3v4m0 10v4M5.6 5.6 8 8m8 8 2.4 2.4M18.4 5.6 16 8m-8 8-2.4 2.4"/></svg></div>
-            <h3>Automações inteligentes</h3>
-            <p>Fluxos que conectam ferramentas, reduzem trabalho repetitivo e melhoram o atendimento.</p>
-            <a href="servicos.html#automacao">Explorar possibilidades <span>↗</span></a>
-          </article>
-          <article class="service-card reveal reveal--delay-2">
-            <span class="service-number">03</span>
-            <div class="service-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v12H4zM8 10h8M8 14h5"/></svg></div>
-            <h3>CRM e organização de leads</h3>
-            <p>Contatos, oportunidades e histórico organizados para acompanhar melhor cada cliente.</p>
-            <a href="servicos.html#crm">Conhecer a estrutura <span>↗</span></a>
-          </article>
-          <article class="service-card reveal reveal--delay-2">
-            <span class="service-number">04</span>
-            <div class="service-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v12H4zM8 10h8M8 14h5"/></svg></div>
-            <h3>Sistemas e plataformas</h3>
-            <p>Aplicações sob medida que organizam processos específicos com clareza e utilidade.</p>
-            <a href="servicos.html#sistemas">Ver possibilidades <span>↗</span></a>
-          </article>
-        </div>
-        <div class="section-action reveal">
-          <a class="button button--ghost button--large" href="servicos.html">Ver todos os detalhes <span>↗</span></a>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="projetos">
-      <div class="container">
-        <div class="section-heading section-heading--compact reveal">
-          <div><span class="section-kicker">Projetos selecionados</span><h2>Clareza no visual. Intenção em cada detalhe.</h2></div>
-          <div class="section-heading__actions">
-            <a class="text-link" href="projetos.html">Ver todos os projetos <span>↗</span></a>
-            <a class="text-link text-link--muted" href="contato.html">Conversar sobre um projeto <span>↗</span></a>
-          </div>
+    <section class="band band--white" id="projetos" aria-labelledby="projetos-title">
+      <div class="container band-grid">
+        <div class="band-index">
+          <span class="band-index__num">02 / Projetos</span>
+          <p class="band-index__note">Estudos de interface preservados em funcionamento.</p>
         </div>
 
-        <div class="projects-grid" data-project-grid data-limit="3" data-layout="featured"></div>
-      </div>
-    </section>
-
-    <section class="section products-section" id="produtos">
-      <div class="products-pattern" aria-hidden="true"></div>
-      <div class="container products-layout">
-        <div class="products-copy reveal">
-          <span class="section-kicker section-kicker--light">Ecossistema Peônia</span>
-          <h2>Produtos próprios, conectados pela mesma inteligência.</h2>
-          <p>Cada solução tem função e personalidade próprias, com uma assinatura visual discreta da marca-mãe.</p>
-          <a class="button button--light button--large" href="contato.html">Acompanhar lançamentos</a>
-        </div>
-        <div class="product-stack">
-          <a class="product-row reveal" href="produto.html?produto=transcreveai" aria-label="Conhecer TranscreveAI, em andamento">
-            <span class="product-row__icon product-row__icon--cyan"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h3l2-5 4 10 3-8 2 3h4"/></svg></span>
-            <div><small>Em andamento</small><h3>TranscreveAI</h3><p>Transcrição e tradução de voz com experiência simples e responsiva.</p></div>
-            <span class="product-row__arrow">↗</span>
-          </a>
-          <a class="product-row reveal reveal--delay-1" href="produto.html?produto=respondeai" aria-label="Conhecer RespondeAI, em andamento">
-            <span class="product-row__icon product-row__icon--blue"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14v11H9l-4 4V5Zm4 5h6m-6 3h4"/></svg></span>
-            <div><small>Em andamento</small><h3>RespondeAI</h3><p>Respostas assistidas e organização de atendimento para agilizar conversas.</p></div>
-            <span class="product-row__arrow">↗</span>
-          </a>
-          <a class="product-row reveal reveal--delay-1" href="produto.html?produto=dizai" aria-label="Conhecer DizAI, em andamento">
-            <span class="product-row__icon product-row__icon--blue"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 3 21v-5a8 8 0 1 1 4 1Z"/></svg></span>
-            <div><small>Em andamento</small><h3>DizAI</h3><p>Ferramentas de comunicação acessível para pessoas e organizações.</p></div>
-            <span class="product-row__arrow">↗</span>
-          </a>
-          <a class="product-row reveal reveal--delay-2" href="produto.html?produto=peonia-crm" aria-label="Conhecer Peônia CRM, em andamento">
-            <span class="product-row__icon product-row__icon--indigo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h5v5H5zM14 5h5v5h-5zM9.5 15h5v5h-5zM10 8h4m-2 2v5"/></svg></span>
-            <div><small>Em andamento</small><h3>Peônia CRM</h3><p>Relacionamento, atendimento e automação em uma plataforma integrada.</p></div>
-            <span class="product-row__arrow">↗</span>
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section--soft" id="sobre">
-      <div class="container about-grid">
-        <div class="about-visual reveal">
-          <div class="about-symbol"><img src="assets/peonia-symbol-indigo.png" alt="Símbolo abstrato de cinco pétalas da Peônia" /></div>
-          <div class="about-module about-module--1"></div><div class="about-module about-module--2"></div><div class="about-module about-module--3"></div>
-        </div>
-        <div class="about-copy reveal reveal--delay">
-          <span class="section-kicker">Sobre a marca</span>
-          <h2>Tecnologia com inteligência, proximidade e cuidado humano.</h2>
-          <p>A Peônia nasce da união entre tecnologia, inteligência artificial e cuidado humano. Criamos soluções digitais capazes de transformar experiências, conectar pessoas e impulsionar inovação.</p>
-          <div class="values-grid">
-            <div><strong>Clareza</strong><span>Soluções simples de entender e usar.</span></div>
-            <div><strong>Conexão</strong><span>Sistemas, pessoas e ideias trabalhando juntos.</span></div>
-            <div><strong>Evolução</strong><span>Produtos preparados para aprender e crescer.</span></div>
-            <div><strong>Cuidado</strong><span>Tecnologia desenhada para contextos reais.</span></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section contact-section" id="contato">
-      <div class="container contact-card reveal">
-        <div class="contact-symbol" aria-hidden="true"><img src="assets/peonia-symbol-white.png" alt="" /></div>
         <div>
-          <span class="section-kicker section-kicker--light">Vamos construir juntos?</span>
-          <h2>Transforme uma ideia em uma experiência digital clara e inteligente.</h2>
+          <div class="section-header-row">
+            <div class="section-header-row__copy">
+              <h2 class="section-title" id="projetos-title">Demonstrações selecionadas</h2>
+              <p class="lead">Três websites interativos construídos para a área da saúde como exercício de direção editorial e desenvolvimento front-end. Identidades, profissionais e registros são inteiramente fictícios.</p>
+            </div>
+            <a class="text-link" href="projetos.html">Ver catálogo completo <span aria-hidden="true">→</span></a>
+          </div>
+
+          <div class="catalog-list">
+            <article class="project-entry">
+              <div class="project-entry__copy">
+                <div class="project-entry__meta">
+                  <span class="project-entry__code">02.1</span>
+                  <span class="project-entry__kind">Demonstração interativa · Dados fictícios</span>
+                </div>
+                <h3>Website para consultório médico</h3>
+                <p>Interface editorial criada para a personagem fictícia Dra. Helena Duarte, estruturando áreas de atuação, trajetória, consultório e perguntas frequentes em navegação direta.</p>
+                <span class="project-entry__specs">Clínica médica · HTML, CSS e JS</span>
+                <div>
+                  <a class="text-link" href="projetos/clinica-medica/">Abrir demonstração <span aria-hidden="true">↗</span></a>
+                </div>
+              </div>
+              <a class="project-entry__frame" href="projetos/clinica-medica/" aria-label="Abrir demonstração: Website para consultório médico">
+                <img src="assets/projects/clinica-medica.webp" alt="Captura da tela inicial da demonstração de website para consultório médico da Dra. Helena Duarte" width="1600" height="1000" loading="eager" decoding="async" />
+              </a>
+            </article>
+
+            <article class="project-entry">
+              <div class="project-entry__copy">
+                <div class="project-entry__meta">
+                  <span class="project-entry__code">02.2</span>
+                  <span class="project-entry__kind">Demonstração interativa · Dados fictícios</span>
+                </div>
+                <h3>Website para clínica de psiquiatria</h3>
+                <p>Estudo de composição calma e tipografia serifada para a personagem fictícia Dra. Marina Avelar, organizado por capítulos sobre abordagem clínica, consulta e dúvidas.</p>
+                <span class="project-entry__specs">Psiquiatria · HTML, CSS e JS</span>
+                <div>
+                  <a class="text-link" href="projetos/psiquiatria/">Abrir demonstração <span aria-hidden="true">↗</span></a>
+                </div>
+              </div>
+              <a class="project-entry__frame" href="projetos/psiquiatria/" aria-label="Abrir demonstração: Website para clínica de psiquiatria">
+                <img src="assets/projects/psiquiatria.webp" alt="Captura da tela inicial da demonstração de website para consultório de psiquiatria da Dra. Marina Avelar" width="1600" height="1000" loading="eager" decoding="async" />
+              </a>
+            </article>
+
+            <article class="project-entry">
+              <div class="project-entry__copy">
+                <div class="project-entry__meta">
+                  <span class="project-entry__code">02.3</span>
+                  <span class="project-entry__kind">Demonstração interativa · Dados fictícios</span>
+                </div>
+                <h3>Website para clínica odontológica</h3>
+                <p>Página demonstrativa da clínica fictícia Alva Odontologia Integrada, reunindo especialidades, equipe ilustrativa, recursos digitais e jornada de atendimento.</p>
+                <span class="project-entry__specs">Odontologia · HTML, CSS e JS</span>
+                <div>
+                  <a class="text-link" href="projetos/odontologia/">Abrir demonstração <span aria-hidden="true">↗</span></a>
+                </div>
+              </div>
+              <a class="project-entry__frame" href="projetos/odontologia/" aria-label="Abrir demonstração: Website para clínica odontológica">
+                <img src="assets/projects/odontologia.webp" alt="Captura da tela inicial da demonstração de website para clínica odontológica Clínica Alva" width="1600" height="1000" loading="eager" decoding="async" />
+              </a>
+            </article>
+          </div>
         </div>
-        <a class="button button--light button--large" href="contato.html">Iniciar uma conversa <span>↗</span></a>
+      </div>
+    </section>
+
+    <section class="band band--tight" id="arquivo" aria-labelledby="arquivo-title">
+      <div class="container band-grid">
+        <div class="band-index">
+          <span class="band-index__num">03 / Arquivo</span>
+          <p class="band-index__note">Propósito atual do domínio.</p>
+        </div>
+
+        <div>
+          <h2 class="sr-only" id="arquivo-title">Sobre este arquivo</h2>
+          <div class="archive-columns">
+            <div class="archive-col">
+              <h3>Encerramento da operação comercial</h3>
+              <p>A Peônia não atua mais como software house, agência ou prestadora de serviços. Formulários comerciais, páginas de orçamento e canais corporativos antigos foram retirados para refletir esse encerramento com clareza.</p>
+            </div>
+            <div class="archive-col">
+              <h3>Preservação e futuras publicações</h3>
+              <p>Este endereço permanece mantido para hospedar o DizAI, sua documentação de privacidade e o registro de projetos selecionados. Outras ferramentas só passam a constar aqui quando houver versão utilizável e links verificáveis.</p>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="container footer-grid">
-      <div class="footer-brand"><img src="assets/peonia-logo-white.png" alt="Peônia" /><p>Tecnologia para criar, conectar e simplificar.</p></div>
-      <div><strong>Navegação</strong><a href="servicos.html">Serviços</a><a href="projetos.html">Projetos</a><a href="#produtos">Produtos</a></div>
-      <div><strong>Contato</strong><a data-contact-email href="mailto:peoniasoftware@gmail.com">peoniasoftware@gmail.com</a><a href="#inicio">Teresina, PI</a></div>
-      <div><strong>Redes</strong><a data-instagram href="https://www.instagram.com/peoniasoftwares" target="_blank" rel="noopener noreferrer">Instagram</a></div>
-      <div><strong>Legal</strong><a href="privacidade.html">Política de privacidade</a><a href="termos.html">Termos de uso</a></div>
-    </div>
-    <div class="container footer-bottom"><span>© 2026 Peônia Software Solutions.</span><span>Inteligência calma, tecnologia humana.</span></div>
-  </footer>
+      <div class="footer-brand">
+        <img src="assets/peonia-logo-white.png" alt="Peônia" width="126" height="30" />
+        <p>Arquivo digital de aplicativos e projetos desenvolvidos sob o nome Peônia.</p>
+      </div>
 
-  <script src="projects-data.js"></script>
-  <script src="projects-render.js"></script>
-  <script src="config.js"></script>
-  <script src="script.js"></script>
+      <div class="footer-col">
+        <strong>Navegação</strong>
+        <a href="index.html" aria-current="page">Início</a>
+        <a href="dizai/">DizAI</a>
+        <a href="projetos.html">Projetos</a>
+      </div>
+
+      <div class="footer-col">
+        <strong>Documentos</strong>
+        <a href="dizai/privacidade.html">Privacidade do DizAI</a>
+        <a href="privacidade.html">Privacidade do site</a>
+        <a href="termos.html">Termos de uso</a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>Peônia — Domínio mantido como arquivo digital.</span>
+      <span>Site estático · Sem formulários ou rastreamento.</span>
+    </div>
+  </footer>
 </body>
 </html>

@@ -1,0 +1,58 @@
+{
+  "redirects": [
+    {
+      "source": "/servicos.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/servicos",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/contato.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/contato",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/produto.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "produto",
+          "value": "dizai"
+        }
+      ],
+      "destination": "/dizai/",
+      "permanent": true
+    },
+    {
+      "source": "/produto",
+      "has": [
+        {
+          "type": "query",
+          "key": "produto",
+          "value": "dizai"
+        }
+      ],
+      "destination": "/dizai/",
+      "permanent": true
+    },
+    {
+      "source": "/produto.html",
+      "destination": "/projetos.html",
+      "permanent": true
+    },
+    {
+      "source": "/produto",
+      "destination": "/projetos.html",
+      "permanent": true
+    }
+  ]
+}
