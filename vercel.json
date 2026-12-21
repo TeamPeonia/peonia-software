@@ -21,6 +21,16 @@
       "permanent": true
     },
     {
+      "source": "/projetos.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/projetos",
+      "destination": "/",
+      "permanent": true
+    },
+    {
       "source": "/produto.html",
       "has": [
         {
@@ -46,12 +56,12 @@
     },
     {
       "source": "/produto.html",
-      "destination": "/projetos.html",
+      "destination": "/",
       "permanent": true
     },
     {
       "source": "/produto",
-      "destination": "/projetos.html",
+      "destination": "/",
       "permanent": true
     }
   ]

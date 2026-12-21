@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="pt-BR">
+<html lang="pt-BR" data-theme="light">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -7,6 +7,7 @@
   <title>DizAI — Distribuição e informações | Peônia</title>
   <link rel="icon" href="../assets/peonia-symbol-indigo.png" />
   <link rel="stylesheet" href="../styles.css" />
+  <script src="../theme.js"></script>
 </head>
 <body>
   <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
@@ -15,22 +16,30 @@
     <div class="container nav-shell">
       <div class="brand-group">
         <a class="brand" href="../index.html" aria-label="Peônia — início">
-          <img class="brand-logo" src="../assets/peonia-logo-indigo.png" alt="Peônia" width="142" height="34" />
+          <img class="brand-logo brand-logo--light" src="../assets/peonia-logo-indigo.png" alt="Peônia" width="142" height="34" />
+          <img class="brand-logo brand-logo--dark" src="../assets/peonia-logo-white.png" alt="Peônia" width="142" height="34" />
         </a>
         <span class="brand-divider" aria-hidden="true"></span>
         <span class="brand-tag">Arquivo digital</span>
       </div>
 
-      <nav class="nav-links" aria-label="Navegação principal">
-        <a href="../index.html">Início</a>
-        <a href="index.html" aria-current="page">DizAI</a>
-        <a href="../projetos.html">Projetos</a>
-      </nav>
+      <div class="nav-right">
+        <nav class="nav-links" aria-label="Navegação principal">
+          <a href="../index.html">Início</a>
+          <a href="index.html" aria-current="page">DizAI</a>
+        </nav>
+
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Ativar modo escuro" aria-pressed="false" title="Ativar modo escuro">
+          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 15.2A8 8 0 0 1 8.8 4 8.5 8.5 0 1 0 20 15.2Z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v2m0 14v2M3 12h2m14 0h2M5.64 5.64l1.42 1.42m9.88 9.88 1.42 1.42M18.36 5.64l-1.42 1.42M7.06 16.94l-1.42 1.42M16 12a4 4 0 1 1-8 0 4 4 0 0 1 8 0Z"/></svg>
+          <span class="theme-toggle__label">Tema</span>
+        </button>
+      </div>
     </div>
   </header>
 
   <main id="conteudo">
-    <section class="page-intro page-intro--dark" aria-labelledby="dizai-heading">
+    <section class="page-intro page-intro--dark floral-accent" aria-labelledby="dizai-heading">
       <div class="container band-grid">
         <div class="band-index">
           <span class="band-index__num">01 / DizAI</span>
@@ -48,7 +57,7 @@
             </div>
           </div>
 
-          <aside class="dizai-status-box" aria-label="Estado da publicação de links">
+          <aside class="dizai-status-box" aria-label="Disponibilidade dos links">
             <span class="mono-label mono-label--inverse">Disponibilidade</span>
             <h2>Links oficiais em atualização</h2>
             <p>Os links diretos de download para computador e das lojas externas serão publicados nesta página assim que os pacotes oficiais forem disponibilizados.</p>
@@ -188,6 +197,7 @@
         <div class="band-index">
           <span class="band-index__num">04 / Ficha</span>
           <p class="band-index__note">Metadados verificáveis.</p>
+          <div class="floral-swatch" aria-hidden="true"></div>
         </div>
 
         <div>
@@ -219,14 +229,13 @@
     <div class="container footer-grid">
       <div class="footer-brand">
         <img src="../assets/peonia-logo-white.png" alt="Peônia" width="126" height="30" />
-        <p>Arquivo digital de aplicativos e projetos desenvolvidos sob o nome Peônia.</p>
+        <p>Arquivo digital de aplicativos desenvolvidos sob o nome Peônia.</p>
       </div>
 
       <div class="footer-col">
         <strong>Navegação</strong>
         <a href="../index.html">Início</a>
         <a href="index.html" aria-current="page">DizAI</a>
-        <a href="../projetos.html">Projetos</a>
       </div>
 
       <div class="footer-col">

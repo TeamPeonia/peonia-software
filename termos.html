@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="pt-BR">
+<html lang="pt-BR" data-theme="light">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -7,6 +7,7 @@
   <title>Termos de uso — Peônia</title>
   <link rel="icon" href="assets/peonia-symbol-indigo.png" />
   <link rel="stylesheet" href="styles.css" />
+  <script src="theme.js"></script>
 </head>
 <body>
   <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
@@ -15,17 +16,25 @@
     <div class="container nav-shell">
       <div class="brand-group">
         <a class="brand" href="index.html" aria-label="Peônia — início">
-          <img class="brand-logo" src="assets/peonia-logo-indigo.png" alt="Peônia" width="142" height="34" />
+          <img class="brand-logo brand-logo--light" src="assets/peonia-logo-indigo.png" alt="Peônia" width="142" height="34" />
+          <img class="brand-logo brand-logo--dark" src="assets/peonia-logo-white.png" alt="Peônia" width="142" height="34" />
         </a>
         <span class="brand-divider" aria-hidden="true"></span>
         <span class="brand-tag">Arquivo digital</span>
       </div>
 
-      <nav class="nav-links" aria-label="Navegação principal">
-        <a href="index.html">Início</a>
-        <a href="dizai/">DizAI</a>
-        <a href="projetos.html">Projetos</a>
-      </nav>
+      <div class="nav-right">
+        <nav class="nav-links" aria-label="Navegação principal">
+          <a href="index.html">Início</a>
+          <a href="dizai/">DizAI</a>
+        </nav>
+
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Ativar modo escuro" aria-pressed="false" title="Ativar modo escuro">
+          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 15.2A8 8 0 0 1 8.8 4 8.5 8.5 0 1 0 20 15.2Z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v2m0 14v2M3 12h2m14 0h2M5.64 5.64l1.42 1.42m9.88 9.88 1.42 1.42M18.36 5.64l-1.42 1.42M7.06 16.94l-1.42 1.42M16 12a4 4 0 1 1-8 0 4 4 0 0 1 8 0Z"/></svg>
+          <span class="theme-toggle__label">Tema</span>
+        </button>
+      </div>
     </div>
   </header>
 
@@ -38,27 +47,22 @@
 
         <section>
           <h2>1. Finalidade do site</h2>
-          <p>Este endereço funciona como arquivo digital de aplicativos e projetos desenvolvidos sob o nome Peônia, após o encerramento das atividades empresariais. O site não constitui oferta de prestação de serviços, consultoria, orçamento ou contratação comercial em nome da antiga empresa.</p>
+          <p>Este endereço funciona como arquivo digital de aplicativos desenvolvidos sob o nome Peônia, após o encerramento das atividades empresariais. O site não constitui oferta de prestação de serviços, consultoria, orçamento ou contratação comercial em nome da antiga empresa.</p>
         </section>
 
         <section>
-          <h2>2. Demonstrações interativas e conteúdos fictícios</h2>
-          <p>As páginas listadas na seção de projetos como demonstrações interativas utilizam nomes, clínicas, profissionais, registros e endereços inteiramente fictícios. Elas são mantidas exclusivamente como referência visual e técnica de interface e não representam clientes reais ou contratos ativos.</p>
-        </section>
-
-        <section>
-          <h2>3. Distribuição de software</h2>
+          <h2>2. Distribuição de software</h2>
           <p>Informações sobre aplicativos disponibilizados neste endereço, como o DizAI, refletem apenas o estado confirmado no momento da publicação. Links de download, lojas externas e compatibilidade são apresentados somente quando verificados, sem garantia implícita de suporte institucional contínuo ou atualizações periódicas.</p>
         </section>
 
         <section>
-          <h2>4. Destinos externos</h2>
+          <h2>3. Destinos externos</h2>
           <p>Quando o site apontar para plataformas externas de distribuição ou documentação de terceiros, a disponibilidade, segurança e condições de uso desses serviços são de responsabilidade dos respectivos provedores.</p>
         </section>
 
         <section>
-          <h2>5. Alterações</h2>
-          <p>Páginas, links de distribuição e itens preservados neste arquivo podem ser atualizados ou retirados a qualquer momento conforme a manutenção do domínio.</p>
+          <h2>4. Alterações</h2>
+          <p>Páginas, links de distribuição e conteúdos preservados neste arquivo podem ser atualizados ou retirados a qualquer momento conforme a manutenção do domínio.</p>
         </section>
       </div>
     </article>
@@ -68,14 +72,13 @@
     <div class="container footer-grid">
       <div class="footer-brand">
         <img src="assets/peonia-logo-white.png" alt="Peônia" width="126" height="30" />
-        <p>Arquivo digital de aplicativos e projetos desenvolvidos sob o nome Peônia.</p>
+        <p>Arquivo digital de aplicativos desenvolvidos sob o nome Peônia.</p>
       </div>
 
       <div class="footer-col">
         <strong>Navegação</strong>
         <a href="index.html">Início</a>
         <a href="dizai/">DizAI</a>
-        <a href="projetos.html">Projetos</a>
       </div>
 
       <div class="footer-col">

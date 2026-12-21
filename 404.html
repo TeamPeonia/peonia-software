@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="pt-BR">
+<html lang="pt-BR" data-theme="light">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -7,6 +7,7 @@
   <title>Página não encontrada — Peônia</title>
   <link rel="icon" href="/assets/peonia-symbol-indigo.png" />
   <link rel="stylesheet" href="/styles.css" />
+  <script src="/theme.js"></script>
 </head>
 <body>
   <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
@@ -15,17 +16,25 @@
     <div class="container nav-shell">
       <div class="brand-group">
         <a class="brand" href="/index.html" aria-label="Peônia — início">
-          <img class="brand-logo" src="/assets/peonia-logo-indigo.png" alt="Peônia" width="142" height="34" />
+          <img class="brand-logo brand-logo--light" src="/assets/peonia-logo-indigo.png" alt="Peônia" width="142" height="34" />
+          <img class="brand-logo brand-logo--dark" src="/assets/peonia-logo-white.png" alt="Peônia" width="142" height="34" />
         </a>
         <span class="brand-divider" aria-hidden="true"></span>
         <span class="brand-tag">Arquivo digital</span>
       </div>
 
-      <nav class="nav-links" aria-label="Navegação principal">
-        <a href="/index.html">Início</a>
-        <a href="/dizai/">DizAI</a>
-        <a href="/projetos.html">Projetos</a>
-      </nav>
+      <div class="nav-right">
+        <nav class="nav-links" aria-label="Navegação principal">
+          <a href="/index.html">Início</a>
+          <a href="/dizai/">DizAI</a>
+        </nav>
+
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Ativar modo escuro" aria-pressed="false" title="Ativar modo escuro">
+          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 15.2A8 8 0 0 1 8.8 4 8.5 8.5 0 1 0 20 15.2Z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v2m0 14v2M3 12h2m14 0h2M5.64 5.64l1.42 1.42m9.88 9.88 1.42 1.42M18.36 5.64l-1.42 1.42M7.06 16.94l-1.42 1.42M16 12a4 4 0 1 1-8 0 4 4 0 0 1 8 0Z"/></svg>
+          <span class="theme-toggle__label">Tema</span>
+        </button>
+      </div>
     </div>
   </header>
 
@@ -43,7 +52,6 @@
           <div class="actions">
             <a class="btn btn--primary" href="/dizai/">Ir para o DizAI <span aria-hidden="true">→</span></a>
             <a class="btn btn--secondary" href="/index.html">Voltar ao início</a>
-            <a class="text-link text-link--neutral" href="/projetos.html">Ver projetos</a>
           </div>
         </div>
       </div>
@@ -54,14 +62,13 @@
     <div class="container footer-grid">
       <div class="footer-brand">
         <img src="/assets/peonia-logo-white.png" alt="Peônia" width="126" height="30" />
-        <p>Arquivo digital de aplicativos e projetos desenvolvidos sob o nome Peônia.</p>
+        <p>Arquivo digital de aplicativos desenvolvidos sob o nome Peônia.</p>
       </div>
 
       <div class="footer-col">
         <strong>Navegação</strong>
         <a href="/index.html">Início</a>
         <a href="/dizai/">DizAI</a>
-        <a href="/projetos.html">Projetos</a>
       </div>
 
       <div class="footer-col">
