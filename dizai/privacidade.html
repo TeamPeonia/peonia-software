@@ -5,28 +5,40 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="description" content="Política de privacidade do DizAI, app da Peônia que transcreve áudio em texto no celular." />
   <title>Política de privacidade do DizAI — Peônia</title>
-  <link rel="icon" href="../assets/peonia-symbol-indigo.png" />
-  <link rel="stylesheet" href="../styles.css" />
+  <link rel="icon" href="/assets/peonia-symbol-indigo.png" />
+  <link rel="stylesheet" href="/styles.css" />
+  <script src="/i18n.js"></script>
+  <script src="/theme.js"></script>
 </head>
-<body class="inner-page legal-page">
-  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+<body>
+  <a class="skip-link" href="#conteudo" data-i18n="skip">Pular para o conteúdo</a>
 
   <header class="site-header" id="inicio">
     <div class="container nav-shell">
-      <a class="brand" href="../index.html" aria-label="Peônia — início">
-        <img class="brand-logo brand-logo--light" src="../assets/peonia-logo-graphite.png" alt="Peônia" />
-        <img class="brand-logo brand-logo--dark" src="../assets/peonia-logo-white.png" alt="Peônia" />
-      </a>
-      <nav class="nav-links" aria-label="Navegação principal">
-        <a href="../servicos.html">Serviços</a><a href="../projetos.html">Projetos</a><a href="../index.html#produtos">Produtos</a><a href="../index.html#sobre">Sobre</a>
-      </nav>
-      <div class="nav-actions">
-        <button class="icon-button" id="themeToggle" type="button" aria-label="Alternar tema" aria-pressed="false"><svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v2m0 14v2M3 12h2m14 0h2M5.64 5.64l1.42 1.42m9.88 9.88 1.42 1.42M18.36 5.64l-1.42 1.42M7.06 16.94l-1.42 1.42M16 12a4 4 0 1 1-8 0 4 4 0 0 1 8 0Z"/></svg><svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 15.2A8 8 0 0 1 8.8 4 8.5 8.5 0 1 0 20 15.2Z"/></svg></button>
-        <a class="button button--small button--primary" href="../contato.html">Falar com a Peônia</a>
-        <button class="menu-button" id="menuToggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobileNav"><span></span><span></span><span></span></button>
+      <div class="brand-group">
+        <a class="brand" href="/" aria-label="Peônia — início" data-i18n-aria="brand.aria">
+          <img class="brand-logo brand-logo--light" src="/assets/peonia-logo-indigo.png" alt="Peônia" width="142" height="34" />
+          <img class="brand-logo brand-logo--dark" src="/assets/peonia-logo-white.png" alt="Peônia" width="142" height="34" />
+        </a>
+        <span class="brand-divider" aria-hidden="true"></span>
+        <span class="brand-tag" data-i18n="brand.tag">Arquivo digital</span>
+      </div>
+
+      <div class="nav-right">
+        <nav class="nav-links" aria-label="Navegação principal" data-i18n-aria="nav.aria">
+          <a href="/" data-i18n="nav.home">Início</a>
+          <a href="/dizai/" data-i18n="nav.dizai">DizAI</a>
+        </nav>
+
+        <button class="lang-toggle" id="langToggle" type="button" aria-label="Mudar idioma para inglês" title="Mudar idioma para inglês">EN</button>
+
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Ativar modo escuro" aria-pressed="false" title="Ativar modo escuro">
+          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 15.2A8 8 0 0 1 8.8 4 8.5 8.5 0 1 0 20 15.2Z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v2m0 14v2M3 12h2m14 0h2M5.64 5.64l1.42 1.42m9.88 9.88 1.42 1.42M18.36 5.64l-1.42 1.42M7.06 16.94l-1.42 1.42M16 12a4 4 0 1 1-8 0 4 4 0 0 1 8 0Z"/></svg>
+          <span class="theme-toggle__label" data-i18n="theme.label">Tema</span>
+        </button>
       </div>
     </div>
-    <nav class="mobile-nav" id="mobileNav" aria-label="Navegação móvel"><a href="../servicos.html">Serviços</a><a href="../projetos.html">Projetos</a><a href="../index.html#produtos">Produtos</a><a href="../index.html#sobre">Sobre</a><a class="button button--primary" href="../contato.html">Falar com a Peônia</a></nav>
   </header>
 
   <main id="conteudo">
@@ -71,10 +83,41 @@
         </section>
       </div>
     </article>
+
+    <div class="legal-back">
+      <div class="container legal-shell">
+        <div class="legal-back__inner">
+          <a class="text-link" href="/dizai/" data-i18n="dizaiPriv.back">← Voltar para a página do DizAI</a>
+        </div>
+      </div>
+    </div>
   </main>
 
-  <footer class="site-footer"><div class="container footer-grid"><div class="footer-brand"><img src="../assets/peonia-logo-white.png" alt="Peônia" /><p>Tecnologia para criar, conectar e simplificar.</p></div><div><strong>Navegação</strong><a href="../servicos.html">Serviços</a><a href="../projetos.html">Projetos</a><a href="../index.html#produtos">Produtos</a></div><div><strong>Contato</strong><a data-contact-email href="mailto:peoniasoftware@gmail.com">peoniasoftware@gmail.com</a><a href="../index.html">Teresina, PI</a></div><div><strong>Redes</strong><a data-instagram href="https://www.instagram.com/peoniasoftwares" target="_blank" rel="noopener noreferrer">Instagram</a></div><div><strong>Legal</strong><a href="../privacidade.html">Política de privacidade</a><a href="../termos.html">Termos de uso</a></div></div><div class="container footer-bottom"><span>© 2026 Peônia Software Solutions.</span><span>Inteligência calma, tecnologia humana.</span></div></footer>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <img src="/assets/peonia-logo-white.png" alt="Peônia" width="126" height="30" />
+        <p data-i18n="footer.desc">Arquivo digital de aplicativos desenvolvidos sob o nome Peônia.</p>
+      </div>
 
-  <script src="../config.js"></script><script src="../script.js"></script>
+      <div class="footer-col">
+        <strong data-i18n="footer.nav">Navegação</strong>
+        <a href="/" data-i18n="nav.home">Início</a>
+        <a href="/dizai/" data-i18n="nav.dizai">DizAI</a>
+      </div>
+
+      <div class="footer-col">
+        <strong data-i18n="footer.docs">Documentos</strong>
+        <a href="/dizai/privacidade.html" aria-current="page" data-i18n="footer.dizaiPrivacy">Privacidade do DizAI</a>
+        <a href="/privacidade.html" data-i18n="footer.sitePrivacy">Privacidade do site</a>
+        <a href="/termos.html" data-i18n="footer.terms">Termos de uso</a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span data-i18n="footer.left">Peônia — Domínio mantido como arquivo digital.</span>
+      <span data-i18n="footer.right">Site estático · Sem formulários ou rastreamento.</span>
+    </div>
+  </footer>
 </body>
 </html>
