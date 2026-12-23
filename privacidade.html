@@ -5,34 +5,37 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="description" content="Política de privacidade do site estático mantido no domínio da Peônia." />
   <title>Política de privacidade — Peônia</title>
-  <link rel="icon" href="assets/peonia-symbol-indigo.png" />
-  <link rel="stylesheet" href="styles.css" />
-  <script src="theme.js"></script>
+  <link rel="icon" href="/assets/peonia-symbol-indigo.png" />
+  <link rel="stylesheet" href="/styles.css" />
+  <script src="/i18n.js"></script>
+  <script src="/theme.js"></script>
 </head>
-<body>
-  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+<body data-page="priv">
+  <a class="skip-link" href="#conteudo" data-i18n="skip">Pular para o conteúdo</a>
 
   <header class="site-header" id="inicio">
     <div class="container nav-shell">
       <div class="brand-group">
-        <a class="brand" href="index.html" aria-label="Peônia — início">
-          <img class="brand-logo brand-logo--light" src="assets/peonia-logo-indigo.png" alt="Peônia" width="142" height="34" />
-          <img class="brand-logo brand-logo--dark" src="assets/peonia-logo-white.png" alt="Peônia" width="142" height="34" />
+        <a class="brand" href="/" aria-label="Peônia — início" data-i18n-aria="brand.aria">
+          <img class="brand-logo brand-logo--light" src="/assets/peonia-logo-indigo.png" alt="Peônia" width="142" height="34" />
+          <img class="brand-logo brand-logo--dark" src="/assets/peonia-logo-white.png" alt="Peônia" width="142" height="34" />
         </a>
         <span class="brand-divider" aria-hidden="true"></span>
-        <span class="brand-tag">Arquivo digital</span>
+        <span class="brand-tag" data-i18n="brand.tag">Arquivo digital</span>
       </div>
 
       <div class="nav-right">
-        <nav class="nav-links" aria-label="Navegação principal">
-          <a href="index.html">Início</a>
-          <a href="dizai/">DizAI</a>
+        <nav class="nav-links" aria-label="Navegação principal" data-i18n-aria="nav.aria">
+          <a href="/" data-i18n="nav.home">Início</a>
+          <a href="/dizai/" data-i18n="nav.dizai">DizAI</a>
         </nav>
+
+        <button class="lang-toggle" id="langToggle" type="button" aria-label="Mudar idioma para inglês" title="Mudar idioma para inglês">EN</button>
 
         <button class="theme-toggle" id="themeToggle" type="button" aria-label="Ativar modo escuro" aria-pressed="false" title="Ativar modo escuro">
           <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 15.2A8 8 0 0 1 8.8 4 8.5 8.5 0 1 0 20 15.2Z"/></svg>
           <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v2m0 14v2M3 12h2m14 0h2M5.64 5.64l1.42 1.42m9.88 9.88 1.42 1.42M18.36 5.64l-1.42 1.42M7.06 16.94l-1.42 1.42M16 12a4 4 0 1 1-8 0 4 4 0 0 1 8 0Z"/></svg>
-          <span class="theme-toggle__label">Tema</span>
+          <span class="theme-toggle__label" data-i18n="theme.label">Tema</span>
         </button>
       </div>
     </div>
@@ -41,33 +44,33 @@
   <main id="conteudo">
     <article class="section legal-content">
       <div class="container legal-shell">
-        <span class="section-kicker">Privacidade do site</span>
-        <h1>Política de privacidade</h1>
-        <p class="legal-intro">Texto informativo atualizado para refletir o funcionamento técnico deste site estático. Deve ser revisado pelo responsável antes de publicação definitiva.</p>
+        <span class="section-kicker" data-i18n="priv.kicker">Privacidade do site</span>
+        <h1 data-i18n="priv.h1">Política de privacidade</h1>
+        <p class="legal-intro" data-i18n="priv.intro">Texto informativo atualizado para refletir o funcionamento técnico deste site estático. Deve ser revisado pelo responsável antes de publicação definitiva.</p>
 
         <section>
-          <h2>1. Natureza do site e ausência de coleta ativa</h2>
-          <p>Este site é composto exclusivamente por páginas estáticas mantidas como arquivo digital e ponto de acesso ao aplicativo DizAI. Não possui backend próprio, formulários de envio, cadastro, autenticação, banco de dados ou área restrita.</p>
+          <h2 data-i18n="priv.s1H2">1. Natureza do site e ausência de coleta ativa</h2>
+          <p data-i18n="priv.s1P">Este site é composto exclusivamente por páginas estáticas mantidas como arquivo digital e ponto de acesso ao aplicativo DizAI. Não possui backend próprio, formulários de envio, cadastro, autenticação, banco de dados ou área restrita.</p>
         </section>
 
         <section>
-          <h2>2. Cookies, preferência visual e rastreamento</h2>
-          <p>Este site não define cookies e não carrega scripts de analytics, pixels de publicidade ou rastreadores de terceiros. Todas as fontes e imagens são servidas a partir do próprio domínio. Quando você alterna entre modo claro e modo escuro, apenas essa preferência visual é salva localmente no seu navegador (<code>localStorage</code>), sem envio a nenhum servidor.</p>
+          <h2 data-i18n="priv.s2H2">2. Cookies, preferências locais e rastreamento</h2>
+          <p data-i18n-html="priv.s2P">Este site não define cookies e não carrega scripts de analytics, pixels de publicidade ou rastreadores de terceiros. Todas as fontes e imagens são servidas a partir do próprio domínio. Ao alternar manualmente o tema (claro/escuro) ou o idioma (português/inglês), apenas essas preferências são salvas localmente no seu navegador (<code>localStorage</code>), sem envio a nenhum servidor.</p>
         </section>
 
         <section>
-          <h2>3. Hospedagem e registros técnicos de acesso</h2>
-          <p>Como ocorre na entrega padrão de páginas na web, o provedor de hospedagem estática processa dados técnicos necessários à entrega das requisições HTTP (como endereço IP, data/hora e recurso acessado), conforme suas próprias políticas de infraestrutura.</p>
+          <h2 data-i18n="priv.s3H2">3. Hospedagem e registros técnicos de acesso</h2>
+          <p data-i18n="priv.s3P">Como ocorre na entrega padrão de páginas na web, o provedor de hospedagem estática processa dados técnicos necessários à entrega das requisições HTTP (como endereço IP, data/hora e recurso acessado), conforme suas próprias políticas de infraestrutura.</p>
         </section>
 
         <section>
-          <h2>4. Aplicativo DizAI e links externos</h2>
-          <p>O aplicativo DizAI possui documentação específica e independente em <a href="dizai/privacidade.html">Política de privacidade do DizAI</a>. Quando links para lojas externas, repositórios ou serviços de terceiros forem publicados neste site, o acesso a esses destinos passará a ser regido pelas políticas de cada plataforma externa.</p>
+          <h2 data-i18n="priv.s4H2">4. Aplicativo DizAI e links externos</h2>
+          <p data-i18n-html="priv.s4P">O aplicativo DizAI possui documentação específica e independente em <a href="/dizai/privacidade.html">Política de privacidade do DizAI</a>. Quando links para lojas externas, repositórios ou serviços de terceiros forem publicados neste site, o acesso a esses destinos passará a ser regido pelas políticas de cada plataforma externa.</p>
         </section>
 
         <section>
-          <h2>5. Atualizações</h2>
-          <p>Este documento deverá ser revisado caso o site passe a oferecer formulários, downloads hospedados com métricas, ferramentas de análise ou novas integrações.</p>
+          <h2 data-i18n="priv.s5H2">5. Atualizações</h2>
+          <p data-i18n="priv.s5P">Este documento deverá ser revisado caso o site passe a oferecer formulários, downloads hospedados com métricas, ferramentas de análise ou novas integrações.</p>
         </section>
       </div>
     </article>
@@ -76,27 +79,27 @@
   <footer class="site-footer">
     <div class="container footer-grid">
       <div class="footer-brand">
-        <img src="assets/peonia-logo-white.png" alt="Peônia" width="126" height="30" />
-        <p>Arquivo digital de aplicativos desenvolvidos sob o nome Peônia.</p>
+        <img src="/assets/peonia-logo-white.png" alt="Peônia" width="126" height="30" />
+        <p data-i18n="footer.desc">Arquivo digital de aplicativos desenvolvidos sob o nome Peônia.</p>
       </div>
 
       <div class="footer-col">
-        <strong>Navegação</strong>
-        <a href="index.html">Início</a>
-        <a href="dizai/">DizAI</a>
+        <strong data-i18n="footer.nav">Navegação</strong>
+        <a href="/" data-i18n="nav.home">Início</a>
+        <a href="/dizai/" data-i18n="nav.dizai">DizAI</a>
       </div>
 
       <div class="footer-col">
-        <strong>Documentos</strong>
-        <a href="dizai/privacidade.html">Privacidade do DizAI</a>
-        <a href="privacidade.html" aria-current="page">Privacidade do site</a>
-        <a href="termos.html">Termos de uso</a>
+        <strong data-i18n="footer.docs">Documentos</strong>
+        <a href="/dizai/privacidade.html" data-i18n="footer.dizaiPrivacy">Privacidade do DizAI</a>
+        <a href="/privacidade.html" aria-current="page" data-i18n="footer.sitePrivacy">Privacidade do site</a>
+        <a href="/termos.html" data-i18n="footer.terms">Termos de uso</a>
       </div>
     </div>
 
     <div class="container footer-bottom">
-      <span>Peônia — Domínio mantido como arquivo digital.</span>
-      <span>Site estático · Sem formulários ou rastreamento.</span>
+      <span data-i18n="footer.left">Peônia — Domínio mantido como arquivo digital.</span>
+      <span data-i18n="footer.right">Site estático · Sem formulários ou rastreamento.</span>
     </div>
   </footer>
 </body>

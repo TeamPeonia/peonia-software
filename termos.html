@@ -5,34 +5,37 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="description" content="Termos de uso do arquivo digital mantido no domínio da Peônia." />
   <title>Termos de uso — Peônia</title>
-  <link rel="icon" href="assets/peonia-symbol-indigo.png" />
-  <link rel="stylesheet" href="styles.css" />
-  <script src="theme.js"></script>
+  <link rel="icon" href="/assets/peonia-symbol-indigo.png" />
+  <link rel="stylesheet" href="/styles.css" />
+  <script src="/i18n.js"></script>
+  <script src="/theme.js"></script>
 </head>
-<body>
-  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+<body data-page="terms">
+  <a class="skip-link" href="#conteudo" data-i18n="skip">Pular para o conteúdo</a>
 
   <header class="site-header" id="inicio">
     <div class="container nav-shell">
       <div class="brand-group">
-        <a class="brand" href="index.html" aria-label="Peônia — início">
-          <img class="brand-logo brand-logo--light" src="assets/peonia-logo-indigo.png" alt="Peônia" width="142" height="34" />
-          <img class="brand-logo brand-logo--dark" src="assets/peonia-logo-white.png" alt="Peônia" width="142" height="34" />
+        <a class="brand" href="/" aria-label="Peônia — início" data-i18n-aria="brand.aria">
+          <img class="brand-logo brand-logo--light" src="/assets/peonia-logo-indigo.png" alt="Peônia" width="142" height="34" />
+          <img class="brand-logo brand-logo--dark" src="/assets/peonia-logo-white.png" alt="Peônia" width="142" height="34" />
         </a>
         <span class="brand-divider" aria-hidden="true"></span>
-        <span class="brand-tag">Arquivo digital</span>
+        <span class="brand-tag" data-i18n="brand.tag">Arquivo digital</span>
       </div>
 
       <div class="nav-right">
-        <nav class="nav-links" aria-label="Navegação principal">
-          <a href="index.html">Início</a>
-          <a href="dizai/">DizAI</a>
+        <nav class="nav-links" aria-label="Navegação principal" data-i18n-aria="nav.aria">
+          <a href="/" data-i18n="nav.home">Início</a>
+          <a href="/dizai/" data-i18n="nav.dizai">DizAI</a>
         </nav>
+
+        <button class="lang-toggle" id="langToggle" type="button" aria-label="Mudar idioma para inglês" title="Mudar idioma para inglês">EN</button>
 
         <button class="theme-toggle" id="themeToggle" type="button" aria-label="Ativar modo escuro" aria-pressed="false" title="Ativar modo escuro">
           <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 15.2A8 8 0 0 1 8.8 4 8.5 8.5 0 1 0 20 15.2Z"/></svg>
           <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v2m0 14v2M3 12h2m14 0h2M5.64 5.64l1.42 1.42m9.88 9.88 1.42 1.42M18.36 5.64l-1.42 1.42M7.06 16.94l-1.42 1.42M16 12a4 4 0 1 1-8 0 4 4 0 0 1 8 0Z"/></svg>
-          <span class="theme-toggle__label">Tema</span>
+          <span class="theme-toggle__label" data-i18n="theme.label">Tema</span>
         </button>
       </div>
     </div>
@@ -41,28 +44,28 @@
   <main id="conteudo">
     <article class="section legal-content">
       <div class="container legal-shell">
-        <span class="section-kicker">Termos do site</span>
-        <h1>Termos de uso</h1>
-        <p class="legal-intro">Texto informativo atualizado para refletir o propósito de arquivo digital e distribuição de aplicativos deste domínio. Deve ser revisado pelo responsável antes de publicação definitiva.</p>
+        <span class="section-kicker" data-i18n="terms.kicker">Termos do site</span>
+        <h1 data-i18n="terms.h1">Termos de uso</h1>
+        <p class="legal-intro" data-i18n="terms.intro">Texto informativo atualizado para refletir o propósito de arquivo digital e distribuição de aplicativos deste domínio. Deve ser revisado pelo responsável antes de publicação definitiva.</p>
 
         <section>
-          <h2>1. Finalidade do site</h2>
-          <p>Este endereço funciona como arquivo digital de aplicativos desenvolvidos sob o nome Peônia, após o encerramento das atividades empresariais. O site não constitui oferta de prestação de serviços, consultoria, orçamento ou contratação comercial em nome da antiga empresa.</p>
+          <h2 data-i18n="terms.s1H2">1. Finalidade do site</h2>
+          <p data-i18n="terms.s1P">Este endereço funciona como arquivo digital de aplicativos desenvolvidos sob o nome Peônia, após o encerramento das atividades empresariais. O site não constitui oferta de prestação de serviços, consultoria, orçamento ou contratação comercial em nome da antiga empresa.</p>
         </section>
 
         <section>
-          <h2>2. Distribuição de software</h2>
-          <p>Informações sobre aplicativos disponibilizados neste endereço, como o DizAI, refletem apenas o estado confirmado no momento da publicação. Links de download, lojas externas e compatibilidade são apresentados somente quando verificados, sem garantia implícita de suporte institucional contínuo ou atualizações periódicas.</p>
+          <h2 data-i18n="terms.s2H2">2. Distribuição de software</h2>
+          <p data-i18n="terms.s2P">Informações sobre aplicativos disponibilizados neste endereço, como o DizAI, refletem apenas o estado confirmado no momento da publicação. Links de download, lojas externas e compatibilidade são apresentados somente quando verificados, sem garantia implícita de suporte institucional contínuo ou atualizações periódicas.</p>
         </section>
 
         <section>
-          <h2>3. Destinos externos</h2>
-          <p>Quando o site apontar para plataformas externas de distribuição ou documentação de terceiros, a disponibilidade, segurança e condições de uso desses serviços são de responsabilidade dos respectivos provedores.</p>
+          <h2 data-i18n="terms.s3H2">3. Destinos externos</h2>
+          <p data-i18n="terms.s3P">Quando o site apontar para plataformas externas de distribuição ou documentação de terceiros, a disponibilidade, segurança e condições de uso desses serviços são de responsabilidade dos respectivos provedores.</p>
         </section>
 
         <section>
-          <h2>4. Alterações</h2>
-          <p>Páginas, links de distribuição e conteúdos preservados neste arquivo podem ser atualizados ou retirados a qualquer momento conforme a manutenção do domínio.</p>
+          <h2 data-i18n="terms.s4H2">4. Alterações</h2>
+          <p data-i18n="terms.s4P">Páginas, links de distribuição e conteúdos preservados neste arquivo podem ser atualizados ou retirados a qualquer momento conforme a manutenção do domínio.</p>
         </section>
       </div>
     </article>
@@ -71,27 +74,27 @@
   <footer class="site-footer">
     <div class="container footer-grid">
       <div class="footer-brand">
-        <img src="assets/peonia-logo-white.png" alt="Peônia" width="126" height="30" />
-        <p>Arquivo digital de aplicativos desenvolvidos sob o nome Peônia.</p>
+        <img src="/assets/peonia-logo-white.png" alt="Peônia" width="126" height="30" />
+        <p data-i18n="footer.desc">Arquivo digital de aplicativos desenvolvidos sob o nome Peônia.</p>
       </div>
 
       <div class="footer-col">
-        <strong>Navegação</strong>
-        <a href="index.html">Início</a>
-        <a href="dizai/">DizAI</a>
+        <strong data-i18n="footer.nav">Navegação</strong>
+        <a href="/" data-i18n="nav.home">Início</a>
+        <a href="/dizai/" data-i18n="nav.dizai">DizAI</a>
       </div>
 
       <div class="footer-col">
-        <strong>Documentos</strong>
-        <a href="dizai/privacidade.html">Privacidade do DizAI</a>
-        <a href="privacidade.html">Privacidade do site</a>
-        <a href="termos.html" aria-current="page">Termos de uso</a>
+        <strong data-i18n="footer.docs">Documentos</strong>
+        <a href="/dizai/privacidade.html" data-i18n="footer.dizaiPrivacy">Privacidade do DizAI</a>
+        <a href="/privacidade.html" data-i18n="footer.sitePrivacy">Privacidade do site</a>
+        <a href="/termos.html" aria-current="page" data-i18n="footer.terms">Termos de uso</a>
       </div>
     </div>
 
     <div class="container footer-bottom">
-      <span>Peônia — Domínio mantido como arquivo digital.</span>
-      <span>Site estático · Sem formulários ou rastreamento.</span>
+      <span data-i18n="footer.left">Peônia — Domínio mantido como arquivo digital.</span>
+      <span data-i18n="footer.right">Site estático · Sem formulários ou rastreamento.</span>
     </div>
   </footer>
 </body>

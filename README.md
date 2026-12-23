@@ -27,7 +27,6 @@ Ao enviar a branch `reformulacao-editorial-b` com `git push origin reformulacao-
 
 ## Tipografia e licenças
 
-O site utiliza exclusivamente fontes auto-hospedadas sob licença SIL Open Font License (OFL), presentes em `assets/fonts/`:
-- `Newsreader` (títulos editoriais)
-- `Manrope` (corpo e interface)
-- `ui-monospace` do sistema (metadados e numeração de seções)
+- `Arista Pro` (Regular 400 e Bold 700, com `Peonia Numerals` para algarismos) nos títulos e destaques de marca — **atenção:** os arquivos presentes em `assets/` são `-trial.ttf` preservados da versão original e devem ser substituídos pelos arquivos licenciados definitivos quando disponíveis.
+- `Manrope` (SIL OFL, `assets/fonts/manrope-latin.woff2`) no corpo de texto e interface.
+- `ui-monospace` do sistema para metadados e numeração de seções.

@@ -15,17 +15,25 @@
     return "light";
   }
 
-  function applyTheme(theme) {
-    root.dataset.theme = theme;
+  function syncLabels() {
     var btn = document.getElementById("themeToggle");
-    if (btn) {
-      var isDark = theme === "dark";
-      btn.setAttribute("aria-pressed", String(isDark));
-      btn.setAttribute("aria-label", isDark ? "Ativar modo claro" : "Ativar modo escuro");
-      btn.setAttribute("title", isDark ? "Ativar modo claro" : "Ativar modo escuro");
-    }
+    if (!btn) return;
+    var isDark = root.dataset.theme === "dark";
+    var tr = typeof window.PEONIA_T === "function" ? window.PEONIA_T : null;
+    var label = tr
+      ? tr(isDark ? "theme.toLight" : "theme.toDark")
+      : (isDark ? "Ativar modo claro" : "Ativar modo escuro");
+    btn.setAttribute("aria-pressed", String(isDark));
+    btn.setAttribute("aria-label", label);
+    btn.setAttribute("title", label);
   }
 
+  function applyTheme(theme) {
+    root.dataset.theme = theme;
+    syncLabels();
+  }
+
+  window.PEONIA_SYNC_THEME_LABELS = syncLabels;
   applyTheme(getInitialTheme());
 
   document.addEventListener("DOMContentLoaded", function () {

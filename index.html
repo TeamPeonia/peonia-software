@@ -5,34 +5,37 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="description" content="Arquivo digital da Peônia: distribuição oficial do aplicativo DizAI e preservação de softwares desenvolvidos sob o nome Peônia." />
   <title>Peônia — Arquivo digital e DizAI</title>
-  <link rel="icon" href="assets/peonia-symbol-indigo.png" />
-  <link rel="stylesheet" href="styles.css" />
-  <script src="theme.js"></script>
+  <link rel="icon" href="/assets/peonia-symbol-indigo.png" />
+  <link rel="stylesheet" href="/styles.css" />
+  <script src="/i18n.js"></script>
+  <script src="/theme.js"></script>
 </head>
-<body>
-  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+<body data-page="home">
+  <a class="skip-link" href="#conteudo" data-i18n="skip">Pular para o conteúdo</a>
 
   <header class="site-header" id="inicio">
     <div class="container nav-shell">
       <div class="brand-group">
-        <a class="brand" href="index.html" aria-label="Peônia — início">
-          <img class="brand-logo brand-logo--light" src="assets/peonia-logo-indigo.png" alt="Peônia" width="142" height="34" />
-          <img class="brand-logo brand-logo--dark" src="assets/peonia-logo-white.png" alt="Peônia" width="142" height="34" />
+        <a class="brand" href="/" aria-label="Peônia — início" data-i18n-aria="brand.aria">
+          <img class="brand-logo brand-logo--light" src="/assets/peonia-logo-indigo.png" alt="Peônia" width="142" height="34" />
+          <img class="brand-logo brand-logo--dark" src="/assets/peonia-logo-white.png" alt="Peônia" width="142" height="34" />
         </a>
         <span class="brand-divider" aria-hidden="true"></span>
-        <span class="brand-tag">Arquivo digital</span>
+        <span class="brand-tag" data-i18n="brand.tag">Arquivo digital</span>
       </div>
 
       <div class="nav-right">
-        <nav class="nav-links" aria-label="Navegação principal">
-          <a href="index.html" aria-current="page">Início</a>
-          <a href="dizai/">DizAI</a>
+        <nav class="nav-links" aria-label="Navegação principal" data-i18n-aria="nav.aria">
+          <a href="/" aria-current="page" data-i18n="nav.home">Início</a>
+          <a href="/dizai/" data-i18n="nav.dizai">DizAI</a>
         </nav>
+
+        <button class="lang-toggle" id="langToggle" type="button" aria-label="Mudar idioma para inglês" title="Mudar idioma para inglês">EN</button>
 
         <button class="theme-toggle" id="themeToggle" type="button" aria-label="Ativar modo escuro" aria-pressed="false" title="Ativar modo escuro">
           <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 15.2A8 8 0 0 1 8.8 4 8.5 8.5 0 1 0 20 15.2Z"/></svg>
           <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v2m0 14v2M3 12h2m14 0h2M5.64 5.64l1.42 1.42m9.88 9.88 1.42 1.42M18.36 5.64l-1.42 1.42M7.06 16.94l-1.42 1.42M16 12a4 4 0 1 1-8 0 4 4 0 0 1 8 0Z"/></svg>
-          <span class="theme-toggle__label">Tema</span>
+          <span class="theme-toggle__label" data-i18n="theme.label">Tema</span>
         </button>
       </div>
     </div>
@@ -42,23 +45,23 @@
     <section class="hero-band" aria-labelledby="hero-title">
       <div class="container band-grid">
         <div class="band-index">
-          <img class="hero-symbol symbol--light" src="assets/peonia-symbol-indigo.png" alt="" aria-hidden="true" width="34" height="34" />
-          <img class="hero-symbol symbol--dark" src="assets/peonia-symbol-white.png" alt="" aria-hidden="true" width="34" height="34" />
-          <span class="band-index__num">00 / Peônia</span>
-          <p class="band-index__note">Domínio preservado para distribuição de aplicativos e registro de software.</p>
+          <img class="hero-symbol symbol--light" src="/assets/peonia-symbol-indigo.png" alt="" aria-hidden="true" width="34" height="34" />
+          <img class="hero-symbol symbol--dark" src="/assets/peonia-symbol-white.png" alt="" aria-hidden="true" width="34" height="34" />
+          <span class="band-index__num" data-i18n="home.idx00">00 / Peônia</span>
+          <p class="band-index__note" data-i18n="home.idx00Note">Domínio preservado para distribuição de aplicativos e registro de software.</p>
         </div>
 
         <div class="hero-body">
-          <h1 class="display-title" id="hero-title"><span class="accent">DizAI</span> e softwares desenvolvidos sob o nome Peônia.</h1>
-          <p class="lead">A Peônia encerrou suas atividades como empresa. Este endereço permanece ativo como arquivo digital dedicado a disponibilizar o aplicativo DizAI e preservar ferramentas desenvolvidas nesse período.</p>
+          <h1 class="display-title" id="hero-title" data-i18n-html="home.h1"><span class="accent">DizAI</span> e softwares desenvolvidos sob o nome Peônia.</h1>
+          <p class="lead" data-i18n="home.lead">A Peônia encerrou suas atividades como empresa. Este endereço permanece ativo como arquivo digital dedicado a disponibilizar o aplicativo DizAI e preservar ferramentas desenvolvidas nesse período.</p>
           <div class="actions">
-            <a class="btn btn--primary" href="dizai/">Acessar página do DizAI <span aria-hidden="true">→</span></a>
-            <a class="text-link text-link--neutral" href="dizai/privacidade.html">Política de privacidade do DizAI <span aria-hidden="true">↗</span></a>
+            <a class="btn btn--primary" href="/dizai/" data-i18n-html="home.ctaDizai">Acessar página do DizAI <span aria-hidden="true">→</span></a>
+            <a class="text-link text-link--neutral" href="/dizai/privacidade.html" data-i18n-html="home.ctaPrivacy">Política de privacidade do DizAI <span aria-hidden="true">↗</span></a>
           </div>
-          <div class="hero-meta-strip" aria-label="Resumo do endereço">
-            <span>Aplicativo em destaque: DizAI</span>
-            <span>Domínio mantido como arquivo</span>
-            <span>Sem operação comercial ativa</span>
+          <div class="hero-meta-strip" aria-label="Resumo do endereço" data-i18n-aria="home.metaAria">
+            <span data-i18n="home.meta1">Aplicativo em destaque: DizAI</span>
+            <span data-i18n="home.meta2">Domínio mantido como arquivo</span>
+            <span data-i18n="home.meta3">Sem operação comercial ativa</span>
           </div>
         </div>
       </div>
@@ -67,56 +70,56 @@
     <section class="band" id="dizai" aria-labelledby="dizai-title">
       <div class="container band-grid">
         <div class="band-index">
-          <span class="band-index__num">01 / Aplicativo</span>
-          <p class="band-index__note">Prioridade funcional deste endereço.</p>
+          <span class="band-index__num" data-i18n="home.idx01">01 / Aplicativo</span>
+          <p class="band-index__note" data-i18n="home.idx01Note">Prioridade funcional deste endereço.</p>
         </div>
 
         <div class="dizai-plate">
           <div class="dizai-plate__editorial floral-accent">
-            <span class="mono-label mono-label--inverse">Transcrição local · Sem cadastro</span>
+            <span class="mono-label mono-label--inverse" data-i18n="home.dizaiTag">Transcrição local · Sem cadastro</span>
             <h2 id="dizai-title">DizAI</h2>
-            <p>Aplicativo desenvolvido para transcrever áudio em texto diretamente no dispositivo, sem enviar gravações para servidores externos e sem coletar estatísticas de uso.</p>
+            <p data-i18n="home.dizaiDesc">Aplicativo desenvolvido para transcrever áudio em texto diretamente no dispositivo, sem enviar gravações para servidores externos e sem coletar estatísticas de uso.</p>
 
             <dl class="dizai-facts">
               <div>
-                <dt>Processamento</dt>
-                <dd>No próprio dispositivo</dd>
+                <dt data-i18n="home.fact1Dt">Processamento</dt>
+                <dd data-i18n="home.fact1Dd">No próprio dispositivo</dd>
               </div>
               <div>
-                <dt>Conta e login</dt>
-                <dd>Não exigidos</dd>
+                <dt data-i18n="home.fact2Dt">Conta e login</dt>
+                <dd data-i18n="home.fact2Dd">Não exigidos</dd>
               </div>
               <div>
-                <dt>Privacidade</dt>
-                <dd>Política publicada (07/12/2026)</dd>
+                <dt data-i18n="home.fact3Dt">Privacidade</dt>
+                <dd data-i18n="home.fact3Dd">Política publicada (07/12/2026)</dd>
               </div>
               <div>
-                <dt>Distribuição</dt>
-                <dd>Página dedicada em preparação de links</dd>
+                <dt data-i18n="home.fact4Dt">Distribuição</dt>
+                <dd data-i18n="home.fact4Dd">Página dedicada em preparação de links</dd>
               </div>
             </dl>
           </div>
 
           <div class="dizai-plate__dist">
-            <span class="mono-label mono-label--indigo">Distribuição e acesso</span>
+            <span class="mono-label mono-label--indigo" data-i18n="home.distTitle">Distribuição e acesso</span>
             <ul class="dist-list">
               <li class="dist-list__row">
-                <strong>Download para computador (PC)</strong>
-                <span>Instalador oficial será publicado aqui assim que o link for confirmado.</span>
+                <strong data-i18n="home.distPcTitle">Download para computador (PC)</strong>
+                <span data-i18n="home.distPcDesc">Instalador oficial será publicado aqui assim que o link for confirmado.</span>
               </li>
               <li class="dist-list__row">
-                <strong>Lojas e plataformas externas</strong>
-                <span>Links de lojas serão exibidos assim que confirmados.</span>
+                <strong data-i18n="home.distStoreTitle">Lojas e plataformas externas</strong>
+                <span data-i18n="home.distStoreDesc">Links de lojas serão exibidos assim que confirmados.</span>
               </li>
               <li class="dist-list__row">
-                <a href="dizai/privacidade.html">
-                  <span>Política de privacidade do DizAI</span>
+                <a href="/dizai/privacidade.html">
+                  <span data-i18n="home.distPrivacyLink">Política de privacidade do DizAI</span>
                   <span aria-hidden="true">↗</span>
                 </a>
               </li>
             </ul>
             <div class="dizai-plate__cta">
-              <a class="btn btn--primary" href="dizai/">Abrir página do DizAI <span aria-hidden="true">→</span></a>
+              <a class="btn btn--primary" href="/dizai/" data-i18n-html="home.distCta">Abrir página do DizAI <span aria-hidden="true">→</span></a>
             </div>
           </div>
         </div>
@@ -126,21 +129,20 @@
     <section class="band band--white band--tight" id="arquivo" aria-labelledby="arquivo-title">
       <div class="container band-grid">
         <div class="band-index">
-          <span class="band-index__num">02 / Arquivo</span>
-          <p class="band-index__note">Propósito atual do domínio.</p>
-          <div class="floral-swatch" aria-hidden="true"></div>
+          <span class="band-index__num" data-i18n="home.idx02">02 / Arquivo</span>
+          <p class="band-index__note" data-i18n="home.idx02Note">Propósito atual do domínio.</p>
         </div>
 
         <div>
-          <h2 class="sr-only" id="arquivo-title">Sobre este arquivo</h2>
+          <h2 class="sr-only" id="arquivo-title" data-i18n="home.archiveSr">Sobre este arquivo</h2>
           <div class="archive-columns">
             <div class="archive-col">
-              <h3>Encerramento da operação comercial</h3>
-              <p>A Peônia não atua mais como software house, agência ou prestadora de serviços. Formulários comerciais, páginas de orçamento e canais corporativos antigos foram retirados para refletir esse encerramento com clareza.</p>
+              <h3 data-i18n="home.archive1Title">Encerramento da operação comercial</h3>
+              <p data-i18n="home.archive1Text">A Peônia não atua mais como software house, agência ou prestadora de serviços. Formulários comerciais, páginas de orçamento e canais corporativos antigos foram retirados para refletir esse encerramento com clareza.</p>
             </div>
             <div class="archive-col">
-              <h3>Preservação e futuras publicações</h3>
-              <p>Este endereço permanece mantido para hospedar o DizAI e sua documentação de privacidade. Outros aplicativos ou ferramentas só passam a constar aqui quando houver versão utilizável e links verificáveis.</p>
+              <h3 data-i18n="home.archive2Title">Preservação e futuras publicações</h3>
+              <p data-i18n="home.archive2Text">Este endereço permanece mantido para hospedar o DizAI e sua documentação de privacidade. Outros aplicativos ou ferramentas só passam a constar aqui quando houver versão utilizável e links verificáveis.</p>
             </div>
           </div>
         </div>
@@ -151,27 +153,27 @@
   <footer class="site-footer">
     <div class="container footer-grid">
       <div class="footer-brand">
-        <img src="assets/peonia-logo-white.png" alt="Peônia" width="126" height="30" />
-        <p>Arquivo digital de aplicativos desenvolvidos sob o nome Peônia.</p>
+        <img src="/assets/peonia-logo-white.png" alt="Peônia" width="126" height="30" />
+        <p data-i18n="footer.desc">Arquivo digital de aplicativos desenvolvidos sob o nome Peônia.</p>
       </div>
 
       <div class="footer-col">
-        <strong>Navegação</strong>
-        <a href="index.html" aria-current="page">Início</a>
-        <a href="dizai/">DizAI</a>
+        <strong data-i18n="footer.nav">Navegação</strong>
+        <a href="/" aria-current="page" data-i18n="nav.home">Início</a>
+        <a href="/dizai/" data-i18n="nav.dizai">DizAI</a>
       </div>
 
       <div class="footer-col">
-        <strong>Documentos</strong>
-        <a href="dizai/privacidade.html">Privacidade do DizAI</a>
-        <a href="privacidade.html">Privacidade do site</a>
-        <a href="termos.html">Termos de uso</a>
+        <strong data-i18n="footer.docs">Documentos</strong>
+        <a href="/dizai/privacidade.html" data-i18n="footer.dizaiPrivacy">Privacidade do DizAI</a>
+        <a href="/privacidade.html" data-i18n="footer.sitePrivacy">Privacidade do site</a>
+        <a href="/termos.html" data-i18n="footer.terms">Termos de uso</a>
       </div>
     </div>
 
     <div class="container footer-bottom">
-      <span>Peônia — Domínio mantido como arquivo digital.</span>
-      <span>Site estático · Sem formulários ou rastreamento.</span>
+      <span data-i18n="footer.left">Peônia — Domínio mantido como arquivo digital.</span>
+      <span data-i18n="footer.right">Site estático · Sem formulários ou rastreamento.</span>
     </div>
   </footer>
 </body>
